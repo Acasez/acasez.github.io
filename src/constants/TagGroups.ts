@@ -3,10 +3,10 @@ export const tagGroups = [
     title: "Programming Languages",
     tags: [
       { name: "C#", colorClass: "bg-[#68217a] text-white" },
-      { name: "Javascript", colorClass: "bg-[#f7df1e] text-[#333]" },
+      /*  { name: "Javascript", colorClass: "bg-[#f7df1e] text-[#333]" }, */
       { name: "Typescript", colorClass: "bg-[#f7df1e] text-[#333]" },
       { name: "Python", colorClass: "bg-[#306998] text-white" },
-      { name: "SQLite", colorClass: "bg-[#003840] text-white" },
+      /* { name: "SQLite", colorClass: "bg-[#003840] text-white" }, */
       { name: "SQL", colorClass: "bg-[#359088] text-white" },
     ],
   },
