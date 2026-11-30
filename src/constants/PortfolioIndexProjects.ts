@@ -1,4 +1,21 @@
-export const mainProjects = [
+import type { TagName } from "../types/tags";
+
+export interface PortfolioProject {
+  imageLocation: string;
+  altText: string;
+  projectTags: TagName[];
+  name: string;
+  subtitle: string;
+  projectPageLink?: string;
+  description: string;
+  itchLink?: string;
+  githubLink?: string;
+  youtubeLink?: string;
+  webpageLinks?: { url: string; label: string }[];
+  hasSubpage?: boolean;
+}
+
+export const mainProjects: PortfolioProject[] = [
   {
     imageLocation: "images/EdvinsLayeredTooltips/TooltipsInGame.JPG",
     altText: "Example of tooltip",
@@ -14,7 +31,7 @@ export const mainProjects = [
   {
     imageLocation: "images/Amsvartne/Amsvartne.JPG",
     altText: "Image of Amsvartne",
-    projectTags: ["Unity", "C#", "Game", "Group", "Level-Design"],
+    projectTags: ["Unity", "C#", "Game", "Group", "Level Design"],
     name: "Amsvartne (2024-2025)",
     subtitle: "Atmospheric Puzzle Platformer",
     projectPageLink: "Amsvartne",
@@ -53,7 +70,7 @@ export const mainProjects = [
   {
     imageLocation: "images/IonGames/IonGameDesignLogo.png",
     altText: "Logo of ION Game Design",
-    projectTags: ["Board-Game", "Internship", "Group"],
+    projectTags: ["Board Game", "Internship", "Group"],
     name: "ION Internship (2024)",
     subtitle: "Internship at ION Games",
     projectPageLink: "IonInternship",
@@ -69,7 +86,7 @@ export const mainProjects = [
   {
     imageLocation: "images/HighFrontier/MoveBurn.jpg",
     altText: "Screenshot of the tutorial",
-    projectTags: ["Board-Game", "Internship", "Group", "Unity", "C#"],
+    projectTags: ["Board Game", "Internship", "Group", "Unity", "C#"],
     name: "High Frontier Tutorial (2025)",
     subtitle: "Tutorial for the digital adaptation of the board game",
     projectPageLink: "HighFrontierTutorial",
@@ -122,7 +139,7 @@ export const mainProjects = [
   },
 ];
 
-export const gameDrafts = [
+export const gameDrafts: PortfolioProject[] = [
   {
     imageLocation: "images/LandOfTheArcane/EarlyCivicTree.jpg",
     altText: "Image of the civic tree draft",
@@ -135,7 +152,7 @@ export const gameDrafts = [
   },
 ];
 
-export const smallProjects = [
+export const smallProjects: PortfolioProject[] = [
   {
     imageLocation: "images/others/BoomerangEnd.JPG",
     altText: "Screenshot of the end of the game",
@@ -232,7 +249,7 @@ export const smallProjects = [
     imageLocation: "images/others/Abyss Final 2.JPG",
     altText:
       "Screenshot of the game, showing a battle where a gunner deciding who to shoot",
-    projectTags: ["Game", "Unreal", "Group", "Level-Design"],
+    projectTags: ["Game", "Unreal", "Group", "Level Design"],
     name: "Abyss Tactics (2018-2019)",
     subtitle: "Fantasy Napoleonic Turn Based Tactics",
     description:

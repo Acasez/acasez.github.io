@@ -1,10 +1,13 @@
-// Updated ProjectTags.tsx
-import "../CSS/ProjectTags.css";
+import { getTagColorClass } from "../constants/TagGroups";
+import type { TagName } from "../types/tags";
 
 interface TagProps {
-  projectTags?: string[];
-  selectedTag?: string | null;
+  projectTags?: TagName[];
+  selectedTag?: TagName | null;
 }
+
+const tagClasses =
+  "inline-flex items-center rounded-full border-0 px-4 py-2 text-sm font-medium uppercase tracking-wide shadow-md transition-all duration-200";
 
 export default function ProjectTags({ projectTags, selectedTag }: TagProps) {
   if (!projectTags) return null;
@@ -14,11 +17,13 @@ export default function ProjectTags({ projectTags, selectedTag }: TagProps) {
       {projectTags.map((tag) => (
         <div
           key={tag}
-          className={`tag ${tag.toLowerCase().replace("#", "sharp").replace(" ", "-")} ${
-            selectedTag === tag ? "selected" : ""
+          className={`${tagClasses} ${getTagColorClass(tag)} ${
+            selectedTag === tag
+              ? "bg-[greenyellow] ring-2 ring-white shadow-lg scale-105"
+              : ""
           }`}
         >
-          {tag.replace("-", " ")}
+          {tag}
         </div>
       ))}
     </div>

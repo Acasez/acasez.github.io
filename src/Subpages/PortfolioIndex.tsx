@@ -8,37 +8,23 @@ import {
   mainProjects,
   gameDrafts,
   smallProjects,
+  type PortfolioProject,
 } from "../constants/PortfolioIndexProjects";
 import { tagGroups } from "../constants/TagGroups";
+import type { TagName } from "../types/tags";
 import MarkdownSection from "../components/MarkdownSection";
 import Section from "../components/Section";
 import ImageDisplay from "../components/ImageDisplay";
 import ProjectLinks from "../components/ProjectLinks";
 import ProjectTags from "../components/ProjectTags";
 
-interface Project {
-  imageLocation: string;
-  altText: string;
-  projectTags: string[];
-  name: string;
-  subtitle: string;
-  projectPageLink?: string;
-  description: string;
-  itchLink?: string;
-  githubLink?: string;
-  youtubeLink?: string;
-  webpageLinks?: { url: string; label: string }[];
-  hasSubpage?: boolean;
-}
-
-// Define a type for your project arrays
-type ProjectArray = Project[];
-
 export default function PortfolioIndex() {
-  const [selectedTag, setSelectedTag] = useState<string | null>(null);
+  const [selectedTag, setSelectedTag] = useState<TagName | null>(null);
 
   // Filter projects based on selected tag
-  const filterProjects = (projects: ProjectArray): ProjectArray => {
+  const filterProjects = (
+    projects: PortfolioProject[],
+  ): PortfolioProject[] => {
     return selectedTag
       ? projects.filter((project) =>
           project.projectTags.includes(selectedTag || ""),
