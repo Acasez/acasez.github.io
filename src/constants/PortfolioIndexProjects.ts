@@ -182,7 +182,7 @@ export const smallProjects: PortfolioProject[] = [
     name: "Who Would Win (2026)",
     subtitle: "React Website to rank characters",
     description:
-      "I set up this site as a little fun project while I was learning React. I’ve long liked to argue “who would win” matchups with my friends, we even have a discord server called Anime Battles where we randomize anime characters out of our favorites list and debate the matchups. This site allows you to do that with any characters. Set up a CSV file with characters, import it and get randomized matchups. The website keeps track of ELO ratings from battles, shows the top current 10, and allows you to export the results as a JSON file. It also features keyboard mapping to vote on, skip or undo matchups.",
+      "I set up this site as a little fun project while I was learning React. I’ve long liked to argue “who would win” matchups with my friends, and we had a game we generated a number of characters from our favorite anime characters and debated who would win in scenarios. This little site can set up matchups automatically from csvs list of characters and display it all in a nice little UI. ",
     githubLink: "https://github.com/Acasez/would-would-win",
     webpageLinks: [
       {
