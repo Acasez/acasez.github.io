@@ -86,7 +86,7 @@ export const mainProjects: PortfolioProject[] = [
   {
     imageLocation: "images/HighFrontier/MoveBurn.jpg",
     altText: "Screenshot of the tutorial",
-    projectTags: ["Board Game", "Internship", "Group", "Unity", "C#"],
+    projectTags: ["Game", "Internship", "Group", "Unity", "C#"],
     name: "High Frontier Tutorial (2025)",
     subtitle: "Tutorial for the digital adaptation of the board game",
     projectPageLink: "HighFrontierTutorial",
@@ -201,6 +201,7 @@ export const smallProjects: PortfolioProject[] = [
     description:
       "Currently I'm doing a fullstack programming course at Lexicon/LTU, where we made a garage application in C# as a task. Since I already knew C# I took some extra time to learn Avalonia UI framework and create a UI for it. Features different types of vehicles that can be parked and unparked, a UI with drop downs and filters. Boats and Airplanes take up 2 and 3 respectively spaces in the garage, and can therefore not be added if there isn't enough empty space in a row.",
     githubLink: "https://github.com/Acasez/Garage-With-Avalonia-UI",
+    hasSubpage: false,
   },
   {
     imageLocation: "images/Wizard's Legacy/HalfwayToInventory.JPG",
