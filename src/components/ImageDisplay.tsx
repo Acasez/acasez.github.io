@@ -5,6 +5,7 @@ interface ImageProps {
   coverImage: boolean;
   // Styling
   className?: string;
+  width?: string;
 }
 
 export default function ImageDisplay({
