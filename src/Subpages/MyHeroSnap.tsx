@@ -41,7 +41,7 @@ export default function MyHeroSnap() {
           </div>
           <div className="w-full max-w-250 items-center">
             <ImageDisplay
-              imageLocation="images/MyHeroSnap/CustomCard-All_Might.png"
+              imageLocation="images/MyHeroSnap-cropped/CustomCard-All_Might.png"
               altText="6 Cost, 18 Power, can only be placed if you are losing this location by 10 or more Power"
               coverImage={true}
               className="max-h-200"
