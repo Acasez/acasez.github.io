@@ -1,5 +1,6 @@
 import ImageDisplay from "../components/ImageDisplay";
 import MarkdownSection from "../components/MarkdownSection";
+import ProjectLinks from "../components/ProjectLinks";
 import Section from "../components/Section";
 import TitleSection from "../components/TitleSection";
 import SnapText from "../markdown/MyHeroSnap.md?raw";
@@ -14,10 +15,37 @@ export default function MyHeroSnap() {
         title="My Hero Snap"
         subtitle="My Hero Academia cards in Marvel Snap"
       />
-      <Section className="bg-gray-400 text-text-light">
-        <MarkdownSection name="Intro" description={MarkdownText.Overview} />
+      <Section className="bg-sky-200 text-text-light">
+        <MarkdownSection name="Intro" description={MarkdownText.Overview}>
+          <ProjectLinks
+            webpageLinks={[
+              {
+                url: "https://joshey40.github.io/CustomMarvelSnap/CardMaker/ ",
+                label: "Card Maker",
+              },
+              {
+                url: "https://marvelsnapzone.com/cards/",
+                label: "Marvel Snap Cards",
+              },
+            ]}
+          />
+        </MarkdownSection>
       </Section>
-      <Section className="bg-gray-400 text-text-light">
+      <Section className="bg-sky-300 text-text-light">
+        <div className="mt-50">
+          <MarkdownSection
+            name="All Might"
+            description={MarkdownText.AllMight}
+          />
+        </div>
+        <ImageDisplay
+          imageLocation="images/MyHeroSnap/CustomCard-All_Might.png"
+          altText="6 Cost, 18 Power, can only be placed if you are losing this location by 10 or more Power"
+          coverImage={false}
+          className="max-h-200"
+        />
+      </Section>
+      <Section className="bg-sky-200 text-text-light">
         <MarkdownSection name="Deku" description={MarkdownText.Deku} />
         <ImageDisplay
           imageLocation="images/MyHeroSnap/CustomCard-Deku.png"
