@@ -1,4 +1,3 @@
-import ImageDisplay from "../components/ImageDisplay";
 import MarkdownSection from "../components/MarkdownSection";
 import ProjectLinks from "../components/ProjectLinks";
 import Section from "../components/Section";
@@ -33,14 +32,7 @@ export default function MyHeroSnap() {
         </MarkdownSection>
       </Section>
       <SnapCard markdownText={MarkdownText} cardName="All_Might" />
-      <Section className="bg-sky-200 text-text-light">
-        <MarkdownSection name="Deku" description={MarkdownText.Deku} />
-        <ImageDisplay
-          imageLocation="images/MyHeroSnap/CustomCard-Deku.png"
-          altText="The game in play"
-          coverImage={false}
-        />
-      </Section>
+      <SnapCard markdownText={MarkdownText} cardName="Dynamight" />
     </>
   );
 }

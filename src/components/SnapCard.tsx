@@ -8,13 +8,19 @@ interface SnapCardProps {
 }
 
 export default function SnapCard({ markdownText, cardName }: SnapCardProps) {
+  const description = (
+    markdownText[cardName] ??
+    markdownText[cardName] ??
+    ""
+  ).replace(/_/g, "");
+
   return (
     <Section className="bg-sky-300 text-text-light flex justify-center">
       <div className="mx-auto flex w-full max-w-8xl flex-row items-center justify-center gap-8 md:flex-row">
         <div className="w-full max-w-200 ml-20">
           <MarkdownSection
             name={cardName.replace(/_/g, " ")}
-            description={markdownText.AllMight}
+            description={description}
           />
         </div>
         <div className="w-full max-w-250 items-center">
