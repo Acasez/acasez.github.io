@@ -92,7 +92,7 @@ she bounces. Kero Kero.
 1 (and then later 0) cost Beast would be fun. Can help you trigger on play synergies more times She
 can also reduce Kitty Pride to 0 so you can play her every turn, though that combo might be too slow
 
-### Tsukoyomi
+### Tsukuyomi
 *Even darkness... comes in a range of shades. So you don't get... to speak of the dark. That muddied, dismal darkness you brought about... we've already devoured it whole.*
 
 &nbsp;
@@ -118,7 +118,6 @@ but he provides great support to others, which is exactly how Hawks operates in 
 
 Great in a Move deck, providing move for a late drawn Dagger or Human Torch. Madame Web is a good
 comparison point. The Feathers works like Agony, merging with the next card you play there and also gives them Moveable.
-Connected Card: Fierce_Feather
 
 ### Edgeshot
 *One must never neglect defense. Especially when attacking...*
@@ -198,7 +197,6 @@ Kurogiri needs to be able to move loads of people, but I couldn't exactly just m
 version of Madame Web. But we have a backstory to take from, and Kurogiri has a Winter Soldier-esque
 background so I just used that mechanic. Instead of just a big body, he gives you near limitless
 location movement. Now he's really good...in a very specific Move & Destroy deck.
-Connected Card: Kurogiri
 ### Gigantomachia
 *A king... must inspire dread. Must be admired. Must be strong*
 
@@ -252,7 +250,7 @@ should be fine.
 
 Also her gun with a Frame Break effect on the card would look fantastic.
 
-### All_for_one
+### All_For_One
 *Why do they assume tomorrow will come for them? No, I won't grant them a moment's rest. Because it's my turn now, and my turn will never end*
 
 &nbsp;

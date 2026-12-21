@@ -14,14 +14,14 @@
         "connectedCard": ""
     },
     {
-        "name": "Present Mic",
+        "name": "Present_Mic",
         "cost": "1",
         "power": "1",
         "effect": "When a card with an Activate ability \nis played here, activate it \n(without using up it's Activate abilities)",
         "connectedCard": ""
     },
     {
-        "name": "Mei Hatsume",
+        "name": "Mei_Hatsume",
         "cost": "1",
         "power": "2",
         "effect": "The first time you play a card of a unique Energy \ncost, give it +1 Power",
@@ -49,7 +49,7 @@
         "connectedCard": ""
     },
     {
-        "name": "Earphone Jack",
+        "name": "Earphone_Jack",
         "cost": "2",
         "power": "0",
         "effect": "Ongoing: Has Power equal to the most \nexpensive card in your opponents hand",
@@ -63,14 +63,14 @@
         "connectedCard": ""
     },
     {
-        "name": "Himiko Toga",
+        "name": "Himiko_Toga",
         "cost": "2",
         "power": "1",
         "effect": "On Reveal: Transform into a copy of \nthe last card that got its Power reduced",
         "connectedCard": ""
     },
     {
-        "name": "Mr. Compress",
+        "name": "Mr_Compress",
         "cost": "2",
         "power": "1",
         "effect": "Cards played here are put in a marble. \nActivate or at the end of the game, \nfree the marbled cards",
@@ -112,21 +112,21 @@
         "connectedCard": ""
     },
     {
-        "name": "Mt Lady",
+        "name": "Mt_Lady",
         "cost": "2",
         "power": "3",
         "effect": "Ongoing: If your deck is empty +6 Power",
         "connectedCard": ""
     },
     {
-        "name": "Best Jeanist",
+        "name": "Best_Jeanist",
         "cost": "2",
         "power": "3",
         "effect": "Activate: Cards cannot move this turn. \nCards that try to move lose 2 Power",
         "connectedCard": ""
     },
     {
-        "name": "One For All",
+        "name": "One_For_All",
         "cost": "2",
         "power": "-",
         "effect": "On Reveal: Give a card here +2 Power for each time \nOne For All has been played and \nWhen Destroyed: Return One For All to hand",
@@ -147,21 +147,21 @@
         "connectedCard": ""
     },
     {
-        "name": "Oboro Shirakumo",
+        "name": "Oboro_Shirakumo",
         "cost": "3",
         "power": "2",
         "effect": "Movable once.\nWhen this is destroyed, replace it with Kurogiri",
         "connectedCard": "Kurogiri"
     },
     {
-        "name": "All For One",
+        "name": "All_For_One",
         "cost": "3",
         "power": "2",
         "effect": "At the end of each turn, if the lowest power card \nhere is weaker than All For One, merge it into this \nand move to a new location.",
         "connectedCard": ""
     },
     {
-        "name": "La Brava",
+        "name": "La_Brava",
         "cost": "3",
         "power": "2",
         "effect": "When you play a card with reduced cost, \ngive it power equal to its cost reduction",
@@ -217,7 +217,7 @@
         "connectedCard": ""
     },
     {
-        "name": "Lady Nagant",
+        "name": "Lady_Nagant",
         "cost": "4",
         "power": "6",
         "effect": "On Reveal: If there is exactly one\nenemy card here, destroy it.",
@@ -245,7 +245,7 @@
         "connectedCard": ""
     },
     {
-        "name": "Plus Ultra!",
+        "name": "Plus_Ultra!",
         "cost": "4",
         "power": "-",
         "effect": "On Reveal: Double the Power of all your cards here",
@@ -266,7 +266,7 @@
         "connectedCard": ""
     },
     {
-        "name": "Star and Stripe",
+        "name": "Star_and_Stripe",
         "cost": "5",
         "power": "5",
         "effect": "Ongoing: Your cards cost 0, \nbut you can only play 2 cards a turn.",
@@ -287,14 +287,14 @@
         "connectedCard": ""
     },
     {
-        "name": "All Might",
+        "name": "All_Might",
         "cost": "6",
         "power": "18",
         "effect": "Can only be played if you are\nlosing this location by 10 or more",
         "connectedCard": ""
     },
     {
-        "name": "Gentle Criminal",
+        "name": "Gentle_Criminal",
         "cost": "7",
         "power": "11",
         "effect": "Costs 1 less for each returned \nto a player's hand this game",

@@ -2,6 +2,7 @@ import MarkdownSection from "../components/MarkdownSection";
 import ProjectLinks from "../components/ProjectLinks";
 import Section from "../components/Section";
 import SnapCard from "../components/SnapCard";
+import snapCards from "../data/snapCards";
 import TitleSection from "../components/TitleSection";
 import SnapText from "../markdown/MyHeroSnap.md?raw";
 import { parseMarkdownByHeaders } from "../utils/parseMarkdown";
@@ -31,15 +32,13 @@ export default function MyHeroSnap() {
           />
         </MarkdownSection>
       </Section>
-      {Object.keys(MarkdownText)
-        .filter((cardName) => cardName !== "Overview")
-        .map((cardName) => (
-          <SnapCard
-            key={cardName}
-            markdownText={MarkdownText}
-            cardName={cardName}
-          />
-        ))}
+      {snapCards.map((card) => (
+        <SnapCard
+          key={card.name}
+          markdownText={MarkdownText}
+          card={card}
+        />
+      ))}
     </>
   );
 }
