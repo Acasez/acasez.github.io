@@ -1,0 +1,324 @@
+[
+    {
+        "Done": "y",
+        "Name": "Deku",
+        "Cost": "1",
+        "Power": "0",
+        "Effect": "The first this card gains \npermanent Power, double it."
+    },
+    {
+        "Done": "y",
+        "Name": "Nezu",
+        "Cost": "1",
+        "Power": "1",
+        "Effect": "Ongoing: Your hand size is 10. \nHas +1 Power for each card in your hand above 7"
+    },
+    {
+        "Done": "y",
+        "Name": "Present Mic",
+        "Cost": "1",
+        "Power": "1",
+        "Effect": "When a card with an Activate ability \nis played here, activate it \n(without using up it's Activate abilities)"
+    },
+    {
+        "Done": "y",
+        "Name": "Mei Hatsume",
+        "Cost": "1",
+        "Power": "2",
+        "Effect": "The first time you play a card of a unique Energy \ncost, give it +1 Power"
+    },
+    {
+        "Done": "y",
+        "Name": "Pixie-Bob",
+        "Cost": "1",
+        "Power": "2",
+        "Effect": "On Reveal: Add a Rock here. \nOngoing: You can move a Rock each turn"
+    },
+    {
+        "Done": "y",
+        "Name": "Cellophane",
+        "Cost": "1",
+        "Power": "3",
+        "Effect": "When this moves, move the weakest\nenemy along with it (if possible)."
+    },
+    {
+        "Done": "y",
+        "Name": "Eri",
+        "Cost": "2",
+        "Power": "-1",
+        "Effect": "Activate: Revert all the changes that has \nhappened on this location this turn\n(Can't be used on the last turn)"
+    },
+    {
+        "Done": "y",
+        "Name": "Earphone Jack",
+        "Cost": "2",
+        "Power": "0",
+        "Effect": "Ongoing: Has Power equal to the most \nexpensive card in your opponents hand"
+    },
+    {
+        "Done": "y",
+        "Name": "Curious",
+        "Cost": "2",
+        "Power": "1",
+        "Effect": "When your opponent plays \na card here, give it -2 Power."
+    },
+    {
+        "Done": "y",
+        "Name": "Himiko Toga",
+        "Cost": "2",
+        "Power": "1",
+        "Effect": "On Reveal: Transform into a copy of \nthe last card that got it's Power reduced"
+    },
+    {
+        "Done": "y",
+        "Name": "Mr. Compress",
+        "Cost": "2",
+        "Power": "1",
+        "Effect": "Cards played here are put in a marble. \nActivate or at the end of the game, \nfree the marbled cards"
+    },
+    {
+        "Done": "y",
+        "Name": "Dynamight",
+        "Cost": "2",
+        "Power": "2",
+        "Effect": "End of Turn: If there is a card with more \npower at this location, gain 2 Power"
+    },
+    {
+        "Done": "y",
+        "Name": "Chargebolt",
+        "Cost": "2",
+        "Power": "2",
+        "Effect": "The first this card gains permanent Power, \nalso get that much extra Energy next turn"
+    },
+    {
+        "Done": "y",
+        "Name": "Edgeshot",
+        "Cost": "2",
+        "Power": "2",
+        "Effect": "When this moves draw a card"
+    },
+    {
+        "Done": "",
+        "Name": "Lizardly",
+        "Cost": "2",
+        "Power": "2",
+        "Effect": "When this would be destroyed, add a random \npiece of Setuna's body to your hand instead"
+    },
+    {
+        "Done": "y",
+        "Name": "Uravity",
+        "Cost": "2",
+        "Power": "2",
+        "Effect": "End of Turn: Return the first card played at this turn \nat this location for both players to their hand"
+    },
+    {
+        "Done": "y",
+        "Name": "Eraserhead",
+        "Cost": "2",
+        "Power": "3",
+        "Effect": "Activate: Remove the text of all \ncards played here this turn."
+    },
+    {
+        "Done": "y",
+        "Name": "Mt Lady",
+        "Cost": "2",
+        "Power": "3",
+        "Effect": "Ongoing: If your deck is empty +6 Power"
+    },
+    {
+        "Done": "y",
+        "Name": "Best Jeanist",
+        "Cost": "2",
+        "Power": "3",
+        "Effect": "Activate: Cards cannot move this turn. \nCards that try to move lose 2 Power"
+    },
+    {
+        "Done": "y",
+        "Name": "One For All",
+        "Cost": "2",
+        "Power": "-",
+        "Effect": "On Reveal: Give a card here +2 Power for each time \nOne For All has been played and \nWhen Destroyed: Return One For All to hand"
+    },
+    {
+        "Done": "",
+        "Name": "Ectoplasm",
+        "Cost": "3",
+        "Power": "1",
+        "Effect": "On Reveal: Create a copy of this at the other locations"
+    },
+    {
+        "Done": "y",
+        "Name": "Hawks",
+        "Cost": "3",
+        "Power": "2",
+        "Effect": "On Reveal: Add 1 Power Feathers to all locations. "
+    },
+    {
+        "Done": "y",
+        "Name": "Tsukoyomi",
+        "Cost": "3",
+        "Power": "2",
+        "Effect": "On Reveal: Add Dark Shadow\nwith twice my Power here. \nWhen one of us Moves, we both Move"
+    },
+    {
+        "Done": "y",
+        "Name": "Oboro Shirakumo",
+        "Cost": "3",
+        "Power": "2",
+        "Effect": "Movable once.\nWhen this is destroyed, replace it with Kurogiri"
+    },
+    {
+        "Done": "y",
+        "Name": "All For One",
+        "Cost": "3",
+        "Power": "2",
+        "Effect": "At the end of each turn, if the lowest power card \nhere is weaker than All For One, merge it into this \nand move to a new location."
+    },
+    {
+        "Done": "y",
+        "Name": "La Brava",
+        "Cost": "3",
+        "Power": "2",
+        "Effect": "When you play a card with reduced cost, \ngive it power equal to it's cost reduction"
+    },
+    {
+        "Done": "y",
+        "Name": "Twice",
+        "Cost": "3",
+        "Power": "3",
+        "Effect": "Whenever you Discard a card, \ncreate a copy of this at a random location"
+    },
+    {
+        "Done": "y",
+        "Name": "Froppy",
+        "Cost": "3",
+        "Power": "5",
+        "Effect": "When you return another card to your hand this\ncard follows and reduces both cards cost by 2"
+    },
+    {
+        "Done": "y",
+        "Name": "Creati",
+        "Cost": "3",
+        "Power": "5",
+        "Effect": "Start of turn: Add a card with cost \nequal to your Max Energy to your hand"
+    },
+    {
+        "Done": "y",
+        "Name": "Mirko",
+        "Cost": "3",
+        "Power": "7",
+        "Effect": "End of Turn: Move this to where\nthe strongest enemy card is"
+    },
+    {
+        "Done": "y",
+        "Name": "Lemillion",
+        "Cost": "4",
+        "Power": "2",
+        "Effect": "Movable. When this enters a location, return\nthe weakest enemy card there to their hand."
+    },
+    {
+        "Done": "y",
+        "Name": "Suneater",
+        "Cost": "4",
+        "Power": "2",
+        "Effect": "Ongoing: Has +3 Power for each\nkeyword among your other cards"
+    },
+    {
+        "Done": "y",
+        "Name": "Dabi",
+        "Cost": "4",
+        "Power": "3",
+        "Effect": "Activate: Gain Power equal to thrice\nyour unspent energy this turn. "
+    },
+    {
+        "Done": "",
+        "Name": "Hood",
+        "Cost": "4",
+        "Power": "5",
+        "Effect": "The first time this would be destroyed, \nafflict an enemy here with -5 Power instead"
+    },
+    {
+        "Done": "y",
+        "Name": "Lady Nagant",
+        "Cost": "4",
+        "Power": "6",
+        "Effect": "On Reveal: If there is exactly one\nenemy card here, destroy it."
+    },
+    {
+        "Done": "y",
+        "Name": "Overhaul",
+        "Cost": "4",
+        "Power": "7",
+        "Effect": "On Reveal: Destroy the last played \nCard here, then resummon it."
+    },
+    {
+        "Done": "y",
+        "Name": "Nejire-Chan",
+        "Cost": "4",
+        "Power": "7",
+        "Effect": "Ongoing: 4 Cost cards cost 2 less."
+    },
+    {
+        "Done": "y",
+        "Name": "Gigatomachia",
+        "Cost": "4",
+        "Power": "12",
+        "Effect": "Can only be played if have a\ncard that cost 6 or more here"
+    },
+    {
+        "Done": "y",
+        "Name": "Plus Ultra!",
+        "Cost": "4",
+        "Power": "-",
+        "Effect": "On Reveal: Double the Power of all your cards here"
+    },
+    {
+        "Done": "y",
+        "Name": "Redestro",
+        "Cost": "5",
+        "Power": "4",
+        "Effect": "Ongoing: Has +2 Power for \neach Created Card in play"
+    },
+    {
+        "Done": "y",
+        "Name": "Shoto",
+        "Cost": "5",
+        "Power": "5",
+        "Effect": "On Reveal: If you have the same Power \nat the other two locations, gain \nOngoing: +5 Power at all locations"
+    },
+    {
+        "Done": "y",
+        "Name": "Star and Stripe",
+        "Cost": "5",
+        "Power": "5",
+        "Effect": "Ongoing: Your cards cost 0, \nbut you can only play 2 cards a turn."
+    },
+    {
+        "Done": "y",
+        "Name": "Endeavor",
+        "Cost": "5",
+        "Power": "8",
+        "Effect": "Objective: Permanently increase the Power of\ncards 10 times -> Double this cards Power."
+    },
+    {
+        "Done": "y",
+        "Name": "Shigaraki",
+        "Cost": "6",
+        "Power": "12",
+        "Effect": "On Reveal: If you have the most Power here,\ndestroy this location and move to another one"
+    },
+    {
+        "Done": "y",
+        "Name": "All Might",
+        "Cost": "6",
+        "Power": "18",
+        "Effect": "Can only be played if you are\nlosing this location by 10 or more"
+    },
+    {
+        "Done": "y",
+        "Name": "Gentle Criminal",
+        "Cost": "7",
+        "Power": "11",
+        "Effect": "Costs 1 less for each returned \nto a players hand this game"
+    }
+]
