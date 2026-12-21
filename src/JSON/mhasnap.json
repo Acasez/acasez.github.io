@@ -70,10 +70,17 @@
         "connectedCard": ""
     },
     {
-        "name": "Mr_Compress",
+        "name": "Mr._Compress",
+        "cost": "3",
+        "power": "4",
+        "effect": "On Reveal: Unreveal the last card played.\nIt's revealed again at the end of the game.",
+        "connectedCard": ""
+    },
+    {
+        "name": "Uravity",
         "cost": "2",
         "power": "1",
-        "effect": "Cards played here are put in a marble. \nActivate or at the end of the game, \nfree the marbled cards",
+        "effect": "End of Turn: Return the first card played at this turn \nat this location for both players to their hand",
         "connectedCard": ""
     },
     {
@@ -95,13 +102,6 @@
         "cost": "2",
         "power": "2",
         "effect": "When this moves draw a card",
-        "connectedCard": ""
-    },
-    {
-        "name": "Uravity",
-        "cost": "2",
-        "power": "2",
-        "effect": "End of Turn: Return the first card played at this turn \nat this location for both players to their hand",
         "connectedCard": ""
     },
     {

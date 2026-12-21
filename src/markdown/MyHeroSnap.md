@@ -255,7 +255,7 @@ Also her gun with a Frame Break effect on the card would look fantastic.
 
 &nbsp;
 
-In designing All For One I wanted to keep his scheming nature, longevity and power stealing abilities. To do that I wanted to have start early, but I can't have All For One cost 1 or 2, can I? Maybe he could had a Havok like ability, could work well with his selfishness. I also considered something like First Steps Galactus, but in the end I settled on this design.
+In designing All For One I wanted to keep his scheming nature, longevity and power stealing abilities. To do that I wanted to have start early, but I can't have All For One cost 1 or 2, can I? Maybe he could have had a Havok like ability reducing your Energy gain, could work well with his selfishness. I also considered something like First Steps Galactus, but in the end I settled on this design.
 
 &nbsp;
 
@@ -319,31 +319,71 @@ Eri isn't a fighter, but her powerful Quirk makes for an interesting card. I lik
 It's a bit strange making Gentle the highest cost card in the set, but I feel bounce decks could use a card like Death and he is a pretty good fit for it. I could see myself replacing Sasquatch with him in some decks or doubling up to have two high power drops in the final turn. Destroying cards feels easier than bouncing in many cases, so I don't think he's OP though.
 
 ### La_Brava
-*Pleeease? I'm already a criminal, what with all the hacking. Besides, as long as I'm with you, Gentle... I'll be happy no matter what happens..*
+*Pleeease? I'm already a criminal, what with all the hacking. Besides, as long as I'm with you, Gentle... I'll be happy no matter what happens.*
 
 &nbsp;
 
-Of course La Brava and Gentle have to synergize, and I like this effect. Good in a variety of decks with cards like Quinjet and Sera too.
+Of course La Brava and Gentle have to synergize, and I like this effect. Good in a variety of decks with cards like Quinjet and Sera too. Originally I was gonna have double cost reductions, but that's both more boring and more abusable for crazy combs with cards Sera.
 
 ### Lemillion
+*A world without smiles and humour has no bright future*
 
+&nbsp;
+
+Lemillion's power is similar to Kitty Pride's but his phasing allows him to build up speed and POWER by phasing through the ground. He is still really limited against tough opponents. I'm flavoring his punches as bounces rather than destroy effects, since that seems far more his vibe. He might be a bit too strong though. A few movement triggers and you can return most of your opponents board.
 ### Mei_Hatsume
+*We may not be fighters... but just like how you guys are trying every trick in the book to protect as many as possible... we're... tackling it in our own way. Inventing stuff... is how the support course does heroics.*
 
-### Mr__Compress
+&nbsp;
 
-### Nejire_Chan
+Mei has an invention for everyone, as long as you have something unique to bring. Drop her on turn 1 and she could give you +6 worth of buffs, but that's requiring optimal draws. Maybe she could be a 1/1. 
+### Mr._Compress
+*Voila! The curtain rises on the first and final escape artist performance of Mr. Compress!!*
 
+&nbsp;
+
+I had a few designs for Compress, since his marbles could do a few different mechanics. I tried something that would allow you to steal cards somehow. But I ended up with this quite simple design, that I like. He has a lot of potential synergies and use cases, and can use his bubbles on both your and your opponents card. Only problem is that his final design is kinda close to Overhaul's.
+### Nejire-Chan
+*Whenever I'd get curious and try to learn about others, I'd wind up driving them away. But then... you asked me that. I got... to learn so much about you two here. And now... I'm all the stronger for it.*
+
+&nbsp;
+
+I wanted to give Nejire a supportive effect since her vertality allows her to use her quirk in supportive ways. Since I made all of the Big Three be 4 cost, this seemed like an alright effect. 
 ### Nezu
+*The single step... feels like an impossible journey. And I believe... once someone takes that unlikely step and carves a path... the ultimate hero rise up. One who surpasses even Yagi. Yes, even All Might Himself.*
 
+&nbsp;
+
+Ah, the principal. He had to keep his planner status in his card somehow, and Snap doesn't have a way to increase hand size yet, so it seemed like an obvious ability. Could be 0 power, since hand size increase is powerful.
 ### One_For_All
+*The first person cultivates the power, and then passes it on to another. The next refines it and passes it on again. In this way, those crying out to be saved and those with brave and true hearts link to form a crystalline network of power!*
 
-### Pixie_Bob
+&nbsp;
 
-### Plus_Ultra_
+One For All seemed like it could be a card of it's own now that Snap is doing spell cards. This design has good flavor, even it might be strange that it does best in a destroy deck. But destroy decks run Uncle Ben, Carnage and Bucky together anyways, and I don't they would normally work together. If you play it six times, it's plus 12 power for 6, but you could harness the power on destroyed cards with cards like Venom and Knull.
+### Pixie-Bob
 
+
+&nbsp;
+
+Pixie Box is clearly the most powerful member of her team, and since Snap started adding some rock synergy, I though this was a nice design. Moving rocks fits her flavor and could maybe be useful in some kinda deck?
+### Plus_Ultra!
+*PLUS ULTRA: PROMINENCE BURN!*
+
+&nbsp;
+
+Feels powerful at 4 at first glance, but 90% of the time this is just weaker than playing Iron Man. Could have some good uses with Boost synergies
 ### Present_Mic
+*The great hero Napoleon Bonaparte once said... 'True heroism consists in being superior to the ills of life.' Plus Ultra!! Break a leg, everyone!!*
 
+&nbsp;
+
+I was thinking of an effect for Midnight and wanted to synergize with all the Activate effects I was making, but then I realized this effect obviusly fits Present Mic much better, since he's explains all the quicks in the anime. He's cheaper than Jocasta who has a similar effect, but you can't set him up in the same way.
 ### Redestro
+*We will tear down the existing framework and rebuild this world... as a place where people are free to be themselves and use their abilities as they see fit!*
+
+&nbsp;
+
 
 ### Star_and_Stripe
 
