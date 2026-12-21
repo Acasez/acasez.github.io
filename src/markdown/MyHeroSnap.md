@@ -118,7 +118,7 @@ but he provides great support to others, which is exactly how Hawks operates in 
 
 Great in a Move deck, providing move for a late drawn Dagger or Human Torch. Madame Web is a good
 comparison point. The Feathers works like Agony, merging with the next card you play there and also gives them Moveable.
-
+Connected Card: Fierce_Feather
 ### Edgeshot
 *One must never neglect defense. Especially when attacking...*
 
@@ -188,7 +188,7 @@ opposite to him. Destroying the location you play him on instead of the others. 
 restriction on allies, but also you are destroying those allies when you dust the location, so plan
 with care.
 
-### Kurogiri
+### Oboro_Shirakumo
 *I am... protector... of what?*
 
 &nbsp;
@@ -197,7 +197,7 @@ Kurogiri needs to be able to move loads of people, but I couldn't exactly just m
 version of Madame Web. But we have a backstory to take from, and Kurogiri has a Winter Soldier-esque
 background so I just used that mechanic. Instead of just a big body, he gives you near limitless
 location movement. Now he's really good...in a very specific Move & Destroy deck.
-
+Connected Card: Kurogiri
 ### Gigantomachia
 *A king... must inspire dread. Must be admired. Must be strong*
 
