@@ -13,11 +13,15 @@ export default function SnapCard({
   cardName,
   connectedCard,
 }: SnapCardProps) {
-  const description = (
-    markdownText[cardName] ??
-    markdownText[cardName] ??
-    ""
-  ).replace(/_/g, "");
+  const markdown = markdownText[cardName] ?? "";
+  const connectedCardFromMarkdown = markdown.match(
+    /^Connected Card:\s*(.+)$/m,
+  )?.[1]
+    .trim();
+  const description = markdown
+    .replace(/^Connected Card:\s*.+(?:\r?\n|$)/m, "")
+    .replace(/_/g, "");
+  const cardToConnect = connectedCard ?? connectedCardFromMarkdown;
 
   return (
     <Section className="bg-sky-300 text-text-light flex justify-center">
@@ -35,9 +39,9 @@ export default function SnapCard({
             coverImage={true}
             className="max-h-200"
           />
-          {connectedCard && (
+          {cardToConnect && (
             <ImageDisplay
-              imageLocation={`images/MyHeroSnap-cropped/CustomCard-${connectedCard}.png`}
+              imageLocation={`images/MyHeroSnap-cropped/CustomCard-${cardToConnect}.png`}
               altText="6 Cost, 18 Power, can only be placed if you are losing this location by 10 or more Power"
               coverImage={true}
               className="max-h-200"
