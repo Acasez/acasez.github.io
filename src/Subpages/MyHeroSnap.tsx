@@ -32,23 +32,41 @@ export default function MyHeroSnap() {
   const [selectedCosts, setSelectedCosts] = useState<number[]>([]);
   const [selectedPowers, setSelectedPowers] = useState<Array<number | "-">>([]);
 
-  const filteredCards = useMemo(() => {
+  const { filteredCards, costCounts, powerCounts } = useMemo(() => {
     const query = searchText.trim().toLocaleLowerCase();
+    const matchesSearch = (card: (typeof snapCards)[number]) =>
+      !query ||
+      `${card.name} ${card.effect} ${card.connectedCard}`
+        .toLocaleLowerCase()
+        .includes(query);
     const matchingCards = snapCards.filter((card) => {
-      const matchesSearch =
-        !query ||
-        `${card.name} ${card.effect} ${card.connectedCard}`
-          .toLocaleLowerCase()
-          .includes(query);
       const matchesCost =
         selectedCosts.length === 0 || selectedCosts.includes(card.cost);
       const matchesPower =
         selectedPowers.length === 0 || selectedPowers.includes(card.power);
 
-      return matchesSearch && matchesCost && matchesPower;
+      return matchesSearch(card) && matchesCost && matchesPower;
     });
 
-    return matchingCards.sort((a, b) => {
+    const costCounts = new Map<number, number>();
+    const powerCounts = new Map<number | "-", number>();
+    snapCards.forEach((card) => {
+      if (
+        matchesSearch(card) &&
+        (selectedPowers.length === 0 || selectedPowers.includes(card.power))
+      ) {
+        costCounts.set(card.cost, (costCounts.get(card.cost) ?? 0) + 1);
+      }
+
+      if (
+        matchesSearch(card) &&
+        (selectedCosts.length === 0 || selectedCosts.includes(card.cost))
+      ) {
+        powerCounts.set(card.power, (powerCounts.get(card.power) ?? 0) + 1);
+      }
+    });
+
+    matchingCards.sort((a, b) => {
       let comparison: number;
       if (sortBy === "name") {
         comparison = a.name.localeCompare(b.name);
@@ -65,6 +83,8 @@ export default function MyHeroSnap() {
       if (comparison === 0) comparison = a.name.localeCompare(b.name);
       return sortDirection === "asc" ? comparison : -comparison;
     });
+
+    return { filteredCards: matchingCards, costCounts, powerCounts };
   }, [searchText, selectedCosts, selectedPowers, sortBy, sortDirection]);
 
   const toggleCost = (cost: number) => {
@@ -158,8 +178,9 @@ export default function MyHeroSnap() {
         <fieldset className="flex flex-wrap items-center gap-2">
           <legend className="mr-2 font-semibold">Cost</legend>
           {costs.map((cost) => {
-            const count = snapCards.filter((card) => card.cost === cost).length;
+            const count = costCounts.get(cost) ?? 0;
             const selected = selectedCosts.includes(cost);
+            if (count === 0 && !selected) return null;
             return (
               <FilterButton
                 key={cost}
@@ -175,10 +196,9 @@ export default function MyHeroSnap() {
         <fieldset className="flex flex-wrap items-center gap-2">
           <legend className="mr-2 font-semibold">Power</legend>
           {powers.map((power) => {
-            const count = snapCards.filter(
-              (card) => card.power === power,
-            ).length;
+            const count = powerCounts.get(power) ?? 0;
             const selected = selectedPowers.includes(power);
+            if (count === 0 && !selected) return null;
             return (
               <FilterButton
                 key={power}

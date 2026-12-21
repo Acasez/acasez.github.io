@@ -1,7 +1,7 @@
 [
     {
         "name": "Deku",
-        "cost": "1",
+        "cost": "0",
         "power": "0",
         "effect": "The first this card gains \npermanent Power, double it.",
         "connectedCard": ""
