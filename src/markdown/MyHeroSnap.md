@@ -25,6 +25,3 @@ combatants near him, no matter if they are friend or foe.
 
 He is obviously strong in decks that play cards with high power and also with the First Steps
 variants of the fantastic four for End of Turn synergies.
-
-### Deku
-Lets start with the protagonist
