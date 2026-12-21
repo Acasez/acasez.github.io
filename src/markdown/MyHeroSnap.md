@@ -119,6 +119,7 @@ but he provides great support to others, which is exactly how Hawks operates in 
 Great in a Move deck, providing move for a late drawn Dagger or Human Torch. Madame Web is a good
 comparison point. The Feathers works like Agony, merging with the next card you play there and also gives them Moveable.
 Connected Card: Fierce_Feather
+
 ### Edgeshot
 *One must never neglect defense. Especially when attacking...*
 
@@ -250,3 +251,106 @@ sniper she is better at taking out solo targets. I don't know how powerful she i
 should be fine. 
 
 Also her gun with a Frame Break effect on the card would look fantastic.
+
+### All_for_one
+*Why do they assume tomorrow will come for them? No, I won't grant them a moment's rest. Because it's my turn now, and my turn will never end*
+
+&nbsp;
+
+In designing All For One I wanted to keep his scheming nature, longevity and power stealing abilities. To do that I wanted to have start early, but I can't have All For One cost 1 or 2, can I? Maybe he could had a Havok like ability, could work well with his selfishness. I also considered something like First Steps Galactus, but in the end I settled on this design.
+
+&nbsp;
+
+Get him early, feed him week cards and let him grow to a big threat. If your opponent has a 1 Power card then he's a 3/3 on turn 3 (effectively a 3/4 since he removed 1 power for them). Then he could eat a 2 power card and then a 4 power, then an 8 power card. But that's the ideal situation, and All For One has no qualms about eating your cards if they are weaker.
+
+### Best_Jeanist
+*You've overreached and are now coming apart at the seams... like cheap, inferior denim!*
+
+&nbsp;
+
+My initial design for Best Jeanist was pretty much just the design for Mercury, but then I had to redesign since she got added. This is fine, a versatile move counter that fits thematically. There might be a better jeanist design out there.
+
+### Cellophane
+*Unlike some of you, my life wasn't full of wild highs and tragic lows. All I had pushing me forward was, like, not wanting to fall behind on the next practical exam, or whatever. And y'know... it's been some tough times, for him. The guy used to look all zonked-out and empty! Anyone'd be better off... not going through all that miserable, tragic crap!*
+
+&nbsp;
+
+Hanta is simple and reliable, a solid option in a control deck. He moves, grabs an enemy in tape and brings them along to be shot by Kingpin...Okay the flavor interaction there is odd, but that's Snap for you. Could be run in some decks, fun draft pick.
+
+### Dabi
+*You must've thought, "As long as I face the future, I can be better!" I can tell you're at a loss for words, so here's the answer! **The past never dies!** Get it yet!? Y'reap what you sow! Let's tango, you and me—Enji Todoroki!! A dance with your son, here in hell!!*
+
+&nbsp;
+
+Thrice is a dangerous text line, but I think it's fine?? Sure play Dabi on turn 4, activate him on 5 without playing anything and he gets 18 power, but you also effectively paid 9 energy for that. That's bad value. He has a lot of synergy potential with Sunspot, She Hulk, Infininaut and energy generating cards, but he should be fine. And Dabi being high power with limited control, that's excellent flavor right there.
+
+### Deku
+*I'm not gonna be your worthless punching bag Deku forever... Kacchan. I'm... I'm the Deku who always does his best!*
+
+&nbsp;
+
+This may seem like a strange design for Deku and it has nothing to do with One For All directly, but it's more about the spirit of it. Izuko Midoria has the will and intelligence to be a hero, but no power. Give him something, and he will give a 100% (see what I did there). It's also a bit of a reference to the thousands of fanfics out there that give him some other quirk or power, and let the story operate from there.
+
+&nbsp;
+
+Deku is great with Hulkbuster, Stick, Maverick and other big buffs. Small +1s don't give him too much to work with. 0 cost is maybe a bit risk, I debated putting him at 1 cost, but it felt like he would see no play then.
+
+### Endeavor
+*That's right, you'll never be All Might, or Deku. Because I've only ever done battle with the weakness within. So don't even dwell... on the notion of some grand rebirth. Go on, keep cursing the true enemy - that weakness. That's... the only thing... that has kept you alive.*
+
+&nbsp;
+
+For a rarer take, Endeavor might actually be my favorite character from my hero. His redemption arc is masterfully written, and MHA is at it's best when it's Keeping Up With The Todorokis. That didn't make his card easier to make. I went with something a bit unorthodox maybe, but as we see in his internship arc, Enji is actually a great teacher and he has trained all his life to catch up to All Might. Every little Power increase helps, and gets you a 5/16 if you succeed. 10 felt like a pretty high number, but it's doable with Venus, Angela, Mei Hatsume, Ironheart and the like. 
+
+&nbsp;
+
+Even with a PROMINENCE BURN double he doesn't still catch up to All Might, without external support which is some ludo narrative connection I love.
+
+### Eri
+*Sensei. Deku and all his friends did all that fun stuff with me, so... once this bad day is all over... I wanna sing for them. I know... that I can't help a lot... but let me fight too!*
+
+&nbsp;
+
+Eri isn't a fighter, but her powerful Quirk makes for an interesting card. I like the mindgames potential in Activate.
+
+### Gentle_Criminal
+*To carve my name in history, for future generations! So that going forward, someone out there... will give a moment's thought to the way I lived, and aspire to it. And this dream is no longer mine alone. Today marks my first step towards true infamy. My dream would be trifling indeed if your words could move me to abandon my course! As you are a U.A. student... I assume you can comprehend... my penchant to dream.*
+
+&nbsp;
+
+It's a bit strange making Gentle the highest cost card in the set, but I feel bounce decks could use a card like Death and he is a pretty good fit for it. I could see myself replacing Sasquatch with him in some decks or doubling up to have two high power drops in the final turn. Destroying cards feels easier than bouncing in many cases, so I don't think he's OP though.
+
+### La_Brava
+*Pleeease? I'm already a criminal, what with all the hacking. Besides, as long as I'm with you, Gentle... I'll be happy no matter what happens..*
+
+&nbsp;
+
+Of course La Brava and Gentle have to synergize, and I like this effect. Good in a variety of decks with cards like Quinjet and Sera too.
+
+### Lemillion
+
+### Mei_Hatsume
+
+### Mr__Compress
+
+### Nejire_Chan
+
+### Nezu
+
+### One_For_All
+
+### Pixie_Bob
+
+### Plus_Ultra_
+
+### Present_Mic
+
+### Redestro
+
+### Star_and_Stripe
+
+### Suneater
+
+### Twice
+
+### Uravity
