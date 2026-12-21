@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import FilterButton from "../components/FilterButton";
 import MarkdownSection from "../components/MarkdownSection";
 import ProjectLinks from "../components/ProjectLinks";
 import Section from "../components/Section";
@@ -82,9 +83,6 @@ export default function MyHeroSnap() {
     );
   };
 
-  const filterButtonClass =
-    "rounded-full border px-3 py-1 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aquamarine";
-
   return (
     <>
       <TitleSection
@@ -109,7 +107,7 @@ export default function MyHeroSnap() {
       </Section>
       <section
         aria-label="Search, sort, and filter cards"
-        className="mx-40 flex flex-col gap-4 rounded-lg bg-green-200 p-4 text-slate-800 shadow"
+        className="mx-80 flex flex-col gap-4 rounded-lg bg-green-200 p-4 text-slate-800 shadow"
       >
         <div className="flex flex-col gap-3 md:flex-row">
           <label className="flex-1">
@@ -163,19 +161,13 @@ export default function MyHeroSnap() {
             const count = snapCards.filter((card) => card.cost === cost).length;
             const selected = selectedCosts.includes(cost);
             return (
-              <button
+              <FilterButton
                 key={cost}
-                type="button"
-                aria-pressed={selected}
-                onClick={() => toggleCost(cost)}
-                className={`${filterButtonClass} ${
-                  selected
-                    ? "border-aquamarine bg-aquamarine/20 text-slate-900"
-                    : "border-slate-500/50 bg-white/50 text-slate-800 hover:bg-white/80"
-                }`}
-              >
-                {cost} <span className="opacity-70">{count}</span>
-              </button>
+                value={cost}
+                amount={count}
+                selected={selected}
+                onToggle={toggleCost}
+              />
             );
           })}
         </fieldset>
@@ -188,22 +180,13 @@ export default function MyHeroSnap() {
             ).length;
             const selected = selectedPowers.includes(power);
             return (
-              <button
+              <FilterButton
                 key={power}
-                type="button"
-                aria-pressed={selected}
-                onClick={() => togglePower(power)}
-                className={`${filterButtonClass} ${
-                  selected
-                    ? "border-aquamarine bg-aquamarine/20 text-slate-900"
-                    : "border-slate-500/50 bg-white/50 text-slate-800 hover:bg-white/80"
-                }`}
-              >
-                {power}{" "}
-                <span className="opacity-70 border p-0.5 border-blue-500 rounded-xl">
-                  {count}
-                </span>
-              </button>
+                value={power}
+                amount={count}
+                selected={selected}
+                onToggle={togglePower}
+              />
             );
           })}
         </fieldset>
