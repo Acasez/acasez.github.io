@@ -31,6 +31,12 @@ export default function MyHeroSnap() {
           />
         </MarkdownSection>
       </Section>
+      <SnapCard
+        key={"Hawks"}
+        markdownText={MarkdownText}
+        cardName={"Hawks"}
+        connectedCard="Fierce_Feather"
+      />
       {Object.keys(MarkdownText)
         .filter((cardName) => cardName !== "Overview")
         .map((cardName) => (

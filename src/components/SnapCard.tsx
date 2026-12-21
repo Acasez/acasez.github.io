@@ -5,9 +5,14 @@ import Section from "./Section";
 interface SnapCardProps {
   markdownText: Record<string, string>;
   cardName: string;
+  connectedCard?: string;
 }
 
-export default function SnapCard({ markdownText, cardName }: SnapCardProps) {
+export default function SnapCard({
+  markdownText,
+  cardName,
+  connectedCard,
+}: SnapCardProps) {
   const description = (
     markdownText[cardName] ??
     markdownText[cardName] ??
@@ -23,13 +28,21 @@ export default function SnapCard({ markdownText, cardName }: SnapCardProps) {
             description={description}
           />
         </div>
-        <div className="w-full max-w-250 items-center">
+        <div className="w-full max-w-250 items-center flex flex-row">
           <ImageDisplay
             imageLocation={`images/MyHeroSnap-cropped/CustomCard-${cardName}.png`}
             altText="6 Cost, 18 Power, can only be placed if you are losing this location by 10 or more Power"
             coverImage={true}
             className="max-h-200"
           />
+          {connectedCard && (
+            <ImageDisplay
+              imageLocation={`images/MyHeroSnap-cropped/CustomCard-${connectedCard}.png`}
+              altText="6 Cost, 18 Power, can only be placed if you are losing this location by 10 or more Power"
+              coverImage={true}
+              className="max-h-200"
+            />
+          )}
         </div>
       </div>
     </Section>
