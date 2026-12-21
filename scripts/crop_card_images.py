@@ -46,3 +46,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+""" cd portfolio-v2 """
+""" python scripts\crop_card_images.py --input "public/images/MyHeroSnap" --height 1200 """
