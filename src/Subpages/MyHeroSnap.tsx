@@ -31,8 +31,15 @@ export default function MyHeroSnap() {
           />
         </MarkdownSection>
       </Section>
-      <SnapCard markdownText={MarkdownText} cardName="All_Might" />
-      <SnapCard markdownText={MarkdownText} cardName="Dynamight" />
+      {Object.keys(MarkdownText)
+        .filter((cardName) => cardName !== "Overview")
+        .map((cardName) => (
+          <SnapCard
+            key={cardName}
+            markdownText={MarkdownText}
+            cardName={cardName}
+          />
+        ))}
     </>
   );
 }
