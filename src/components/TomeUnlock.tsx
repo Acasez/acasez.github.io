@@ -1,5 +1,3 @@
-import "../CSS/aowStyle.css";
-
 interface UnlockProps {
   name: string;
   tier?: number;
