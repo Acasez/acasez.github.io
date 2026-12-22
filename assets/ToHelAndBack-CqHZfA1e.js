@@ -1,4 +1,4 @@
-import{i as e,t}from"./index-CWqsGlCx.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-BmEyGwSB.js";import{t as s}from"./ProjectLinks-DkQqizeg.js";import{t as c}from"./List-CdhLepCd.js";/* empty css                */var l=e(),u=`### Overview\r
+import{i as e,t}from"./index-C7ToJcoR.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-ECcgNVyU.js";import{t as s}from"./ProjectLinks-BVqUumCN.js";import{t as c}from"./List-DjyVfeT1.js";/* empty css                */var l=e(),u=`### Overview\r
 To Hel and Back is a Norse mythology-inspired hack-and-slash roguelike. You play as Sif, fighting through levels with a battle axe and a throwing axe that lets you teleport to its landing point. Between levels, you choose runes that shape your build.\r
 \r
 ### AxeThrow\r

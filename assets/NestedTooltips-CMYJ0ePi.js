@@ -1,4 +1,4 @@
-import{i as e,t}from"./index-CWqsGlCx.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-BmEyGwSB.js";import{t as s}from"./ProjectLinks-DkQqizeg.js";import{t as c}from"./List-CdhLepCd.js";var l=e(),u=`### Overview\r
+import{i as e,t}from"./index-C7ToJcoR.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-ECcgNVyU.js";import{t as s}from"./ProjectLinks-BVqUumCN.js";import{t as c}from"./List-DjyVfeT1.js";var l=e(),u=`### Overview\r
 Edvin's Nested Tooltips is exactly what it sounds like, it's a Unity Asset that helps easily add nested tooltips. Perfect for strategy games, rpg's or just any game with many mechanics and subsystems. Originally I was planning to put it up for purchase on the Unity Asset Store, but that proved a real hassle so I decided to instead make it available for free on itch.io (though you can still donate on itch if you really like it).\r
 \r
 ### Tooltips\r
