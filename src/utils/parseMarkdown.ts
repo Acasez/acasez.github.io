@@ -1,35 +1,35 @@
 export function parseMarkdownByHeaders(
   markdown: string,
 ): Record<string, string> {
-  const sections: Record<string, string> = {};
-  const lines = markdown.split("\n");
-  let currentSection = "";
-  let currentContent: string[] = [];
+  // A Map avoids clashes with names such as "constructor" or "__proto__"
+  const sections = new Map<string, string[]>();
+  let currentContent: string[] | undefined;
+  let openFence: string | undefined;
 
-  for (const line of lines) {
+  for (const line of markdown.split(/\r?\n/)) {
     const trimmedLine = line.trim();
 
-    // Match headers like "#", "##", or "###" with optional leading/trailing whitespace
-    const headerMatch = trimmedLine.match(/^#{1,3}\s+(.+)$/);
-
-    if (headerMatch) {
-      // Save the previous section (if it exists)
-      if (currentSection) {
-        sections[currentSection] = currentContent.join("\n").trim();
-        currentContent = [];
+    if (openFence) {
+      // Closing fence: same character, at least as long, nothing after it
+      const close = trimmedLine.match(/^(`{3,}|~{3,})$/);
+      if (close && close[1].startsWith(openFence)) openFence = undefined;
+    } else {
+      const headerMatch = trimmedLine.match(/^#{1,3}\s+(.+)$/);
+      if (headerMatch) {
+        const title = headerMatch[1];
+        // Repeated titles share one section
+        currentContent = sections.get(title) ?? [];
+        if (currentContent.length) currentContent.push("");
+        sections.set(title, currentContent);
+        continue;
       }
-      // Start a new section
-      currentSection = headerMatch[1].trim();
-    } else if (currentSection) {
-      // Add the line to the current section
-      currentContent.push(line);
+      openFence = trimmedLine.match(/^(`{3,}(?=[^`]*$)|~{3,})/)?.[1];
     }
+
+    currentContent?.push(line);
   }
 
-  // Save the last section
-  if (currentSection) {
-    sections[currentSection] = currentContent.join("\n").trim();
-  }
-
-  return sections;
+  return Object.fromEntries(
+    [...sections].map(([title, lines]) => [title, lines.join("\n").trim()]),
+  );
 }
