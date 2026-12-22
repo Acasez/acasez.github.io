@@ -5,6 +5,12 @@ interface UnlockProps {
   unitTier?: number;
   description: string;
   tags?: string[];
+  abilityLabel?: string;
+  abilities?: {
+    icon: string;
+    name: string;
+    description: string;
+  }[];
 }
 
 // Lookup object for numbers 1-10
@@ -28,6 +34,8 @@ export default function TomeUnlock({
   unitTier,
   description,
   tags,
+  abilityLabel = "Abilities",
+  abilities,
 }: UnlockProps) {
   return (
     <div className="m-2 ml-5 border-t border-sky-300">
@@ -39,9 +47,9 @@ export default function TomeUnlock({
           {unitTier && `, Tier ${romanNumerals[unitTier]}`}
         </p>
         <p className="italic text-[1rem]">{description}</p>
-        <div className="flex flex-row gap-2">
-          {tags &&
-            tags.map((tag) => (
+        {tags && (
+          <div className="flex flex-wrap gap-2">
+            {tags.map((tag) => (
               <span
                 key={tag}
                 className="bg-sky-700 text-text-light rounded-lg py-1 border-2 text-center px-2 -py-1"
@@ -49,7 +57,28 @@ export default function TomeUnlock({
                 {tag}
               </span>
             ))}
-        </div>
+          </div>
+        )}
+        {abilities && abilities.length > 0 && (
+          <div className="mt-2">
+            <h5 className="mb-1 font-semibold">{abilityLabel}</h5>
+            <div className="flex flex-col gap-2">
+              {abilities.map((ability) => (
+                <div key={ability.name} className="flex gap-2">
+                  <span aria-hidden="true" className="shrink-0">
+                    {ability.icon}
+                  </span>
+                  <div>
+                    <p className="font-semibold">{ability.name}</p>
+                    <p className="text-sm text-text-flavor">
+                      {ability.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );
