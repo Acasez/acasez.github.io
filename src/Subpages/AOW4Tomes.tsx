@@ -5,6 +5,13 @@ export default function AOW4Tomes() {
   return (
     <>
       <div className="text-2xl text-center underline m-2">Age of Tomes 4</div>
+      <div className="text-center mx-40">
+        I have been wanting to try modding games for years and last year I spent
+        quite some time trying to make a Age of Wonders 4 mod, but the
+        documentation was sparse and the modding software was not great. Still I
+        did design some tomes, with units, spells and even some art so that I
+        can post here.
+      </div>
       <CustomTome
         name="Tome of Spirits"
         subtitle="Astral/Dark - Communicate with the Lost"
