@@ -4,7 +4,7 @@ import TomeUnlock from "../components/TomeUnlock";
 export default function AOW4Tomes() {
   return (
     <>
-      <div>Age of Tomes 4</div>
+      <div className="text-2xl text-center underline m-2">Age of Tomes 4</div>
       <CustomTome
         name="Tome of Spirits"
         subtitle="Astral/Dark - Communicate with the Lost"
@@ -20,9 +20,18 @@ export default function AOW4Tomes() {
         tier={1}
         type="Tile Improvement, Structure"
         unitTier={2}
-        description="Ancestral sites help you connect to your ancestors and gain more knowledge
+        description="Ancestral sites help you connect to your ancestors and gain knowledge
       thought lost."
         tags={["Counts as Knowledge Post", "+3 Knowledge per Tome", "+5 Mana"]}
+      />
+      <TomeUnlock
+        name="Learn From Those Lost"
+        tier={1}
+        type="Buff Spell"
+        unitTier={2}
+        description="Target a friendly unit that died. Remove its corpse. Give
+								all other friendly units Bolstered Resistance and Strengthened equal to its tier for the
+								rest of the battle"
       />
     </>
   );
