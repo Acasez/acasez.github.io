@@ -7,7 +7,7 @@ interface UnlockProps {
   tags?: string[];
   abilityLabel?: string;
   abilities?: {
-    icon: string;
+    icon?: string;
     name: string;
     description: string;
   }[];
@@ -61,15 +61,17 @@ export default function TomeUnlock({
         )}
         {abilities && abilities.length > 0 && (
           <div className="mt-2">
-            <h5 className="mb-1 font-semibold">{abilityLabel}</h5>
+            <h5 className="mb-1 font-semibold ml-25">{abilityLabel}</h5>
             <div className="flex flex-col gap-2">
               {abilities.map((ability) => (
                 <div key={ability.name} className="flex gap-2">
-                  <span aria-hidden="true" className="shrink-0">
-                    {ability.icon}
-                  </span>
+                  {ability.icon && (
+                    <span aria-hidden="true" className="shrink-0">
+                      {ability.icon}
+                    </span>
+                  )}
                   <div>
-                    <p className="font-semibold">{ability.name}</p>
+                    <p className="font-semibold">- {ability.name}</p>
                     <p className="text-sm text-text-flavor">
                       {ability.description}
                     </p>

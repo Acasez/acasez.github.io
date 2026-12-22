@@ -42,7 +42,7 @@ export default function AOW4Tomes() {
           tier={2}
           type="Buff Spell"
           description="Spirit Walk allows your units to temporarily pass into the ethereal realm and bypass obstacles."
-          abilityLabel="Effect"
+          abilityLabel=""
           abilities={[
             {
               icon: "",
@@ -61,18 +61,18 @@ export default function AOW4Tomes() {
           tags={["First Strike"]}
           abilities={[
             {
-              icon: "⚔",
+              icon: "",
               name: "Melee Strike",
               description: "Repeating - Deals 12 Physical, 4 Spirit Damage",
             },
             {
-              icon: "🛡",
+              icon: "",
               name: "Guardian Spirits",
               description:
                 "Defense Mode grants +2 Defence and +2 Resistance to adjacent allies",
             },
             {
-              icon: "🔗",
+              icon: "",
               name: "Immobilising Spirits",
               description:
                 "1 Action. 80% chance to immobilise target enemy. Range 1",
@@ -87,18 +87,18 @@ export default function AOW4Tomes() {
           description="Spirit Shamans have a connection to death that allows them to sustain allies on the brink of death and cast doom on their foes."
           abilities={[
             {
-              icon: "💀",
+              icon: "",
               name: "Ranged Strike",
               description: "Repeating - Deals 15 Spirit Damage",
             },
             {
-              icon: "❤",
+              icon: "",
               name: "Hold onto Life",
               description:
                 "1 Action, Once per battle. Give a unit Steadfast until next turn",
             },
             {
-              icon: "☠",
+              icon: "",
               name: "Mark for the Grave",
               description:
                 "1 Action, Once per battle. Enemy unit gets Doomed for 3 turns, 90% chance. Doomed: -3 defence/resistance, halves all healing received",
@@ -120,7 +120,7 @@ export default function AOW4Tomes() {
                 "Halves morale penalty for other friendly units when one of these units die",
             },
             {
-              icon: "💡",
+              icon: "",
               name: "Knowledge from Death",
               description:
                 "When a non-summon unit dies next to one of these units you gain Knowledge equal to its tier",
@@ -136,7 +136,132 @@ export default function AOW4Tomes() {
 						blinding enemies and growing your cities. Strengthen your cities and blind your foes with the
 						power of the sun."
         tomeImageLocation={"images/AOW4/TomeOfTheSun.png"}
-      />
+      >
+        <TomeUnlock
+          name="Solar Altar"
+          type="Tile Improvement, Structure"
+          description="Channelling mana directly from sunlight."
+          tags={["Counts as a Conduit", "+20 Mana"]}
+          abilityLabel="Effects"
+          abilities={[
+            {
+              name: "Nature Spell Cost",
+              description:
+                "Your Nature spells cost 20% less mana to cast and sustain in the city",
+            },
+            {
+              name: "Order Spell Cost",
+              description:
+                "Your Order spells cost 20% less mana to cast and sustain in the city",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Solar Guardian"
+          tier={4}
+          type="Shield Unit"
+          unitTier={3}
+          description="Solar guardians are sworn to protect us and blind foes with radiant light."
+          abilities={[
+            {
+              name: "Melee Strike",
+              description:
+                "Repeating - Deal 15 physical, 5 fire, 5 spirit damage",
+            },
+            {
+              name: "Blinding Flare",
+              description:
+                "1 Action, 2 turns cooldown. Enemies in two tiles have a 75% chance to be blinded",
+            },
+            {
+              name: "Blinding Radiance",
+              description: "Melee attackers have 50% chance to be blinded",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Sun Ray"
+          tier={5}
+          type="Combat Spell"
+          description="Blind foes with fury of the sun."
+          abilityLabel="Effect"
+          abilities={[
+            {
+              name: "Radiant Blast",
+              description:
+                "Deal 30 fire, 20 spirit damage to units in 1 hex radius. 90% chance to be blinded for a turn",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Summon Sunlight Mote"
+          tier={5}
+          type="Combat Summon Spell"
+          description="Summon a small aspect of the sun that will guide us on our journey."
+          abilityLabel="Sunlight Mote Abilities"
+          abilities={[
+            {
+              name: "Elemental Magic Fighter",
+              description: "Immune to spirit damage",
+            },
+            {
+              name: "Melee Strike",
+              description: "Repeating - Deal 10 fire, 10 spirit damage",
+            },
+            {
+              name: "Aura of the Sun",
+              description:
+                "The Sunlight Mote and adjacent allies are immune to being blinded",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Sunblessed Harvests"
+          tier={5}
+          type="Sustained City Spell"
+          description="The sun blesses our crops and brings prosperity."
+          tags={["High Mana Cost"]}
+          abilityLabel="Effects"
+          abilities={[
+            {
+              name: "Bountiful Harvest",
+              description: "The city produces +15% more food",
+            },
+            {
+              name: "Stable Society",
+              description: "+15 city stability",
+            },
+            {
+              name: "Imperium Bonus",
+              description: "+5 Imperium if city at max stability",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Sun-Priest"
+          tier={6}
+          type="Battle Mage Unit"
+          unitTier={4}
+          description="Sun-Priests dispels darkness and blasts those blinded by the sun."
+          abilities={[
+            {
+              name: "Ranged Attack",
+              description:
+                "Repeating, range 3. Deal 12 spirit damage, 12 fire damage",
+            },
+            {
+              name: "Dispel Darkness",
+              description:
+                "1 Action. Removes tile effects and removes negative statuses on friendly units within 2 spaces",
+            },
+            {
+              name: "Spark of the Sun",
+              description:
+                "Always hits and deals 25% more damage to blinded foes",
+            },
+          ]}
+        />
+      </CustomTome>
     </>
   );
 }
