@@ -1,5 +1,3 @@
-import "../CSS/aowStyle.css";
-
 interface TomeProps {
   name: string;
   tier: number;
@@ -26,7 +24,7 @@ export default function CustomTome({
             <h1 className="text-2xl underline font-bold text-striking">
               {name}
             </h1>
-            <span className="bg-blue-300 rounded-xl p-2 border-2 border-blue-700 max-w-30 text-lg text-center">
+            <span className="bg-sky-700 text-text-light rounded-lg py-1 border-2 max-w-30 text-lg text-center">
               Tier {tier} Tome
             </span>
             <p className="italic text-lg">{subtitle}</p>

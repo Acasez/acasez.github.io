@@ -15,7 +15,7 @@ function NavItem({ item, depth }: NavItemProps) {
   const visibleChildren = (item.children ?? []).filter(isVisible);
   const hasChildren = visibleChildren.length > 0;
   const header = item.header || "Dashboard";
-  const linkClassName = `block text-text-light no-underline whitespace-nowrap overflow-hidden text-ellipsis transition-all duration-300 hover:text-gray-300 [&.active]:font-bold ${
+  const linkClassName = `block text-text-light no-underline whitespace-nowrap overflow-hidden transition-all duration-300 hover:text-gray-300 [&.active]:font-bold ${
     depth === 0 ? "" : "px-4 py-2 hover:bg-gray-800"
   }`;
 

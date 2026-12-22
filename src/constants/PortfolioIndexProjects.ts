@@ -134,7 +134,7 @@ export const mainProjects: PortfolioProject[] = [
     projectPageLink: "ToHelAndBack",
     description:
       "Hack and Slash about a fallen warrior attempting to battle out of Hel. Defeat the enemies in your way and upgrade your abilities.\n\nStarted as a school project with 10 other students, I worked with game mechanics, balance, UI and level design. 5 of us continued working on it afterwards and it was nominated for the Skövde Academic Game Award (SAGA) in 2021.",
-    itchLink: "https://acasez.itch.io/to-hel-and-back", // Fixed the itchLink
+    itchLink: "https://acasez.itch.io/to-hel-and-back",
     youtubeLink: "https://www.youtube.com/watch?v=7FwxtrYJtMs",
   },
 ];

@@ -30,19 +30,22 @@ export default function TomeUnlock({
   tags,
 }: UnlockProps) {
   return (
-    <div className="portfolio-row sidebar-section">
-      <div className="unit-row">
-        <h4 className="unit-name">{name}</h4>
-        <p className="unit-type">
+    <div className="m-2 ml-5 ">
+      <div className="flex flex-col gap-1">
+        <h4 className="text-2xl font-bold">{name}</h4>
+        <p className="text-text-flavor text-sm mb-1">
           {tier && `Tier ${romanNumerals[tier]} - `}
           {type}
           {unitTier && `, Tier ${romanNumerals[unitTier]}`}
         </p>
-        <p className="unit-description">{description}</p>
-        <div className="tags">
+        <p className="italic text-[1rem]">{description}</p>
+        <div className="flex flex-row gap-2">
           {tags &&
             tags.map((tag) => (
-              <span key={tag} className="tag">
+              <span
+                key={tag}
+                className="bg-sky-700 text-text-light rounded-lg py-1 border-2 text-center px-2 -py-1"
+              >
                 {tag}
               </span>
             ))}
