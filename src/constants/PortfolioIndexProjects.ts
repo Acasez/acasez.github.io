@@ -17,6 +17,7 @@ export interface PortfolioProject {
   youtubeLink?: string;
   webpageLinks?: { url: string; label: string }[];
   hasSubpage?: boolean;
+  endorsement?: string;
 }
 
 type PortfolioProjectMetadata = Omit<PortfolioProject, "description">;
@@ -67,6 +68,7 @@ const mainProjectMetadata: PortfolioProjectMetadata[] = [
         label: "Municipality Project Page",
       },
     ],
+    endorsement: "MariaGustavsson",
   },
   {
     imageLocation: "images/MariestadDigitalAdaptation/MariestadDigital.JPG",
