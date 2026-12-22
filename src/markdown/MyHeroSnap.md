@@ -384,11 +384,29 @@ I was thinking of an effect for Midnight and wanted to synergize with all the Ac
 
 &nbsp;
 
-
+Redestro was going to deal with Created Cards from the start, he both makes them by his company and reacts to them, stress quirk growing more powerful to surprises. So why not just make him grow powerful from both. This is maybe slightly overtuned? Drop Ultron next turn and he can get 20 power, but then you have a board of 2 power drones that lose the other locations. So it might be fine. I was more considering a collector package, so maybe he should only get power for cards created in hand like Victoria Hand.
 ### Star_and_Stripe
+*I'll never forget the sight of those two hair tufts! He was my role model from that day forward!! As a show of my own even greater dedication to peace, I went for... eight tufts!*
 
+&nbsp;
+
+New Order needed to be something game breaking, and I think this effect certainly fits. My first design was just "Ongoing: Your cards cost 0, but you can only play 2 cards a turn." but War Machine breaks that completely. This effect is even stranger, but I don't think it's game breaking. Should be able to lead to some fun combos.
 ### Suneater
+*I might not understand your grief. Your rage. Everything that led you here... but I know all about solid bonds!! And my friends don't use each other... because friends don't eat friends.*
 
+&nbsp;
+
+I'm counting searchable words; On Reveal, Ongoing, Move, Activate, Destroy and Discard as keywords, so in a crazy deck Suneater can have 20 power. But as we saw, when Tamaki gets a chance to eat a lot he can be pretty powerful. Aurora has the closest comparable ability and she could hypothetically be 27 power spread out over different areas with boost and on reveal synergy.
 ### Twice
+*There's no place for insane guys like me in society. As for the people heroes like to save... yeah, they're always the good, virtuous ones. Anyway, I finally accepted me for me and decided to make myself useful to the League of Villains... because I wanna be okay with me being me*
+
+&nbsp;
+
+Similarly to Toga with shapeshifters, Snap already has a few copy cards with Mister Sinister, Brood and Multiple Man. But this effect feels unique and pretty interesting deckbuilding option. You need to buff Twice, have a way to move one or two copies, but then you can just Modok and a get a board full of them as he doubles exponentially. 
 
 ### Uravity
+*When I saw him struggling, with the odds stacked against him... it got me thinking... Who protects the heroes when they need protecting?*
+
+&nbsp;
+
+Defensive bounce card? Feels like a nice niche. She can protect a location from decks that rely on few big cards and bounce good on reveal effects. Play two things at once and sneak past. 
