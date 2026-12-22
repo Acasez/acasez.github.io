@@ -73,7 +73,10 @@ export default function TomeUnlock({
           </div>
         )}
         {groups.map((group) => (
-          <div key={group.label} className="mt-2">
+          <div
+            key={group.label}
+            className="mt-1 border border-stone-300 p-1 max-w-150 rounded-lg"
+          >
             <h5 className="mb-1 font-semibold ml-25">{group.label}</h5>
             <div className="flex flex-col gap-2">
               {group.abilities.map((ability) => (
