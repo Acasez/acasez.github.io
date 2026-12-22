@@ -2,6 +2,7 @@ import ProjectLinks from "./ProjectLinks";
 import overviewMarkdown from "../markdown/Intro.md?raw";
 import { parseMarkdownByHeaders } from "../utils/parseMarkdown";
 import MarkdownSection from "./MarkdownSection";
+import ImageDisplay from "./ImageDisplay";
 
 const DESC = parseMarkdownByHeaders(overviewMarkdown);
 
@@ -10,10 +11,10 @@ export default function HeroSection() {
     <>
       <section id="top" className="bg-linear-to-b from-sky-300">
         <div className="flex flex-row p-3 gap-3">
-          <img
-            className="rounded-lg w-75 h-75"
-            src="images/AboutMe/Photo.jpg"
-            alt="Picture of me"
+          <ImageDisplay
+            imageLocation="images/AboutMe/Photo.jpg"
+            altText="Picture of me"
+            coverImage={false}
           />
           <div className="text-black text-lg">
             <h2 className="text-4xl text-center underline m-1">Heya!</h2>
