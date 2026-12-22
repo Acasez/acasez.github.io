@@ -262,6 +262,145 @@ export default function AOW4Tomes() {
           ]}
         />
       </CustomTome>
+      <CustomTome
+        name="Tome of Aether"
+        subtitle="Materium/Astral - Master the Skies"
+        tier={4}
+        description="I love airships, and AOW4 currently lacks airships. The Tome of Aether is a lategame tome that lets you build great airships, dominate the skies, bomb surface dwellers and even let your cities take to the skies."
+        tomeImageLocation="images/AOW4/TomeOfAether.png"
+      >
+        <TomeUnlock
+          name="Airship Dock"
+          type="Tile Improvement, Structure"
+          description="Move your armies across the skies and bypasses all the dangers"
+          tags={[
+            "Counts as Quarry",
+            "+5 Production",
+            "+10 Gold",
+            "Unit Deployment",
+          ]}
+          abilityLabel="Special Effects"
+          abilities={[
+            {
+              name: "Airship Lift",
+              description:
+                "Units that start their turn on an airship dock gain flying and fast movement for the turn. This benefit ends if they enter combat.",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Airship"
+          tier={7}
+          type="Mythic Unit"
+          unitTier={4}
+          description="Aetheric powered airships are the cornerstone of our fleet."
+          tags={[
+            "Flying",
+            "Construct",
+            "Charge Resistance",
+            "Demolisher",
+            "Explorer",
+          ]}
+          abilities={[
+            {
+              name: "Drop Rocks",
+              description: "Deals 20 physical damage to adjacent units",
+            },
+            {
+              name: "Fire Cannon",
+              description: "Repeating - Deals 8 physical, 8 fire damage",
+            },
+            {
+              name: "Skyship",
+              description:
+                "Takes half damage from melee attacks from units without flying",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Drone"
+          tier={7}
+          type="Mythic Unit"
+          unitTier={4}
+          description="Small drones can be sent to deal with weaker threats or deployed from our fortresses."
+          tags={["Flying", "Explosive Death", "Low Maintenance"]}
+          abilities={[
+            {
+              name: "Zap",
+              description: "Repeating - Deals 12 lightning damage, range 3",
+            },
+            {
+              name: "Charge Strike",
+              description: "Deal 18 physical damage",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Skyport"
+          tier={8}
+          type="City Structure"
+          description="Skyports are the economic centre of airborne empires. They provide newly built airships with bonuses and produce more gold the more there are as you build aerial trade routes."
+          tags={[
+            "Flying units start with one rank",
+            "+10 Draft",
+            "+5 Gold for every Skyport",
+          ]}
+        />
+        <TomeUnlock
+          name="Lift City"
+          tier={9}
+          type="Sustained Strategic City Spell"
+          description="The grandest of magic, the lift city spell raises the entire city to the sky. This provides defensive bonuses and as well imperium for having glorious sky cities. The spell does demand a good amount to mana to maintain though. To say nothing of what would happen, should the city fall."
+          tags={[
+            "+20 Fortification Health",
+            "+4 Vision Radius",
+            "+5 Imperium Income per city core structure",
+            "High Maintenance",
+            "High Damage if Spell Ends",
+          ]}
+        />
+        <TomeUnlock
+          name="Floating Fortress"
+          tier={9}
+          type="Shock Unit"
+          unitTier={5}
+          description="Floating Fortresses are in essence just bigger, grander skyships. With drones to deploy, more powerful arcane cannons and bombs to drop, they are the flagships of the empire."
+          tags={[
+            "Flying",
+            "Construct",
+            "Charge Resistance",
+            "Demolisher",
+            "Reinforced",
+            "Siege Breaker",
+            "High Maintenance",
+          ]}
+          abilities={[
+            {
+              name: "Drop Bombs",
+              description:
+                "Deals 30 physical, 30 fire damage to adjacent units. 1 Action",
+            },
+            {
+              name: "Fire Cannons",
+              description: "Repeating - Deals 14 physical, 14 fire damage",
+            },
+            {
+              name: "Deploy Drone",
+              description: "Summons a Drone. 1 Action, Once per Battle",
+            },
+            {
+              name: "Flagship",
+              description:
+                "Only one per army. Adjacent units get +5 Morale per turn",
+            },
+            {
+              name: "Skyship",
+              description:
+                "Takes half damage from melee attacks from units without flying",
+            },
+          ]}
+        />
+      </CustomTome>
     </>
   );
 }

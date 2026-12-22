@@ -18,7 +18,7 @@ export default function CustomTome({
   children,
 }: TomeProps) {
   return (
-    <article className="m-1 rounded-lg border-l-2 border-aquamarine bg-gray-100">
+    <article className="m-1 mb-3 rounded-lg border-l-2 border-aquamarine bg-gray-100">
       <div className="flex w-full gap-2 p-2">
         <div className="max-w-60 border-amber-400 border-2 rounded-2xl">
           <img src={tomeImageLocation} alt={name} />
