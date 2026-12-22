@@ -1,9 +1,12 @@
+import type { ReactNode } from "react";
+
 interface TomeProps {
   name: string;
   tier: number;
   subtitle: string;
   description: string;
   tomeImageLocation: string;
+  children?: ReactNode;
 }
 
 export default function CustomTome({
@@ -12,10 +15,11 @@ export default function CustomTome({
   subtitle,
   description,
   tomeImageLocation,
+  children,
 }: TomeProps) {
   return (
-    <div className="flex border-l-2 border-aquamarine rounded-lg bg-gray-100 m-1">
-      <div className="flex gap-2 w-full p-2">
+    <article className="m-1 rounded-lg border-l-2 border-aquamarine bg-gray-100">
+      <div className="flex w-full gap-2 p-2">
         <div className="max-w-60 border-amber-400 border-2 rounded-2xl">
           <img src={tomeImageLocation} alt={name} />
         </div>
@@ -32,6 +36,11 @@ export default function CustomTome({
           <p className="tome-description">{description}</p>
         </div>
       </div>
-    </div>
+      {children && (
+        <div className="ml-6 border-l-2 border-slate-300 pl-4 pb-2">
+          {children}
+        </div>
+      )}
+    </article>
   );
 }

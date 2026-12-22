@@ -30,7 +30,7 @@ export default function TomeUnlock({
   tags,
 }: UnlockProps) {
   return (
-    <div className="m-2 ml-5 ">
+    <div className="m-2 ml-5 border-t border-sky-300">
       <div className="flex flex-col gap-1">
         <h4 className="text-2xl font-bold">{name}</h4>
         <p className="text-text-flavor text-sm mb-1">
