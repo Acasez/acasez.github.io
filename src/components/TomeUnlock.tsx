@@ -11,6 +11,14 @@ interface UnlockProps {
     name: string;
     description: string;
   }[];
+  abilityGroups?: {
+    label: string;
+    abilities: {
+      icon?: string;
+      name: string;
+      description: string;
+    }[];
+  }[];
 }
 
 // Lookup object for numbers 1-10
@@ -36,7 +44,12 @@ export default function TomeUnlock({
   tags,
   abilityLabel = "Abilities",
   abilities,
+  abilityGroups,
 }: UnlockProps) {
+  const groups =
+    abilityGroups ??
+    (abilities?.length ? [{ label: abilityLabel, abilities }] : []);
+
   return (
     <div className="m-2 ml-5 border-t border-sky-300">
       <div className="flex flex-col gap-1">
@@ -59,11 +72,11 @@ export default function TomeUnlock({
             ))}
           </div>
         )}
-        {abilities && abilities.length > 0 && (
-          <div className="mt-2">
-            <h5 className="mb-1 font-semibold ml-25">{abilityLabel}</h5>
+        {groups.map((group) => (
+          <div key={group.label} className="mt-2">
+            <h5 className="mb-1 font-semibold ml-25">{group.label}</h5>
             <div className="flex flex-col gap-2">
-              {abilities.map((ability) => (
+              {group.abilities.map((ability) => (
                 <div key={ability.name} className="flex gap-2">
                   {ability.icon && (
                     <span aria-hidden="true" className="shrink-0">
@@ -80,7 +93,7 @@ export default function TomeUnlock({
               ))}
             </div>
           </div>
-        )}
+        ))}
       </div>
     </div>
   );

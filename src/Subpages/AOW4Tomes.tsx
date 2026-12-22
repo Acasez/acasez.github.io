@@ -401,6 +401,141 @@ export default function AOW4Tomes() {
           ]}
         />
       </CustomTome>
+      <CustomTome
+        name="Tome of Craft"
+        tier={4}
+        subtitle="Materium - Improve your Golems, your Industry, and Your People"
+        description="Age of Wonders already has a few tomes to do with artifice (Artifice, the Construct, Dreadnought and the Creator), but you can never have enough. Improve your golems, your industry, and your people."
+        tomeImageLocation="images/AOW4/TomeOfCraft.png"
+      >
+        <TomeUnlock
+          name="Manaforge"
+          type="Tile Improvement"
+          description="Runic artifacts from every village"
+          tags={[
+            "Counts as Quarry",
+            "+20 Production",
+            "-10 Mana",
+            "+5 Item Forge Parts",
+          ]}
+        />
+        <TomeUnlock
+          name="Artificer"
+          tier={7}
+          type="Support Unit"
+          unitTier={4}
+          description="Master tinkerers and inventors, at home in the forge or field of battle."
+          abilityGroups={[
+            {
+              label: "Abilities",
+              abilities: [
+                {
+                  name: "Runic Pistol",
+                  description:
+                    "Deals 20 Physical Damage, 5 Lightning Damage, range 3",
+                },
+                {
+                  name: "Rapid Tinkering",
+                  description:
+                    "3 Action, Once per battle. Heal up to 50% to a construct, or resurrect one at 50% health",
+                },
+                {
+                  name: "Create Turret",
+                  description:
+                    "1 Action, Once per battle. Summons an immobile turret with a ranged attack",
+                },
+              ],
+            },
+            {
+              label: "Turret Cannon",
+              abilities: [
+                {
+                  name: "Turret Cannon",
+                  description: "Repeating - Deals 12 Physical Damage",
+                },
+              ],
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Brass Golem"
+          tier={7}
+          type="Skirmisher Unit"
+          unitTier={4}
+          description="Forged of energy and metal."
+          tags={["Fast Movement", "Construct"]}
+          abilities={[
+            {
+              name: "Melee Strike",
+              description: "Deals 24 physical damage, 4 lightning damage",
+            },
+            {
+              name: "Lightning Arc",
+              description:
+                "Deals 15 lightning damage, chains to up to enemies, range 3. 2 Turns cooldown",
+            },
+            {
+              name: "Charged Metal",
+              description:
+                "Melee attackers have a 50% chance to be electrified",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Overcharge Protocol"
+          tier={8}
+          type="Tactical Buff Spell"
+          description="Some sparks never hurt anyone, right?"
+          abilityLabel="Effect"
+          abilities={[
+            {
+              name: "Overcharge",
+              description:
+                "Deal 10 Fire damage to a construct. It gains Strengthened 3 and regains all its action points. (Can only cast once per construct each battle)",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Automated Crucible"
+          tier={8}
+          type="City Structure"
+          description="The age of industry is here."
+          tags={["+25 Production"]}
+          abilityLabel="Projects"
+          abilities={[
+            {
+              name: "Produce Mana Batteries",
+              description: "Convert 20% of production into mana",
+            },
+            {
+              name: "Produce Spare Parts",
+              description: "Convert 20% of production into draft",
+            },
+            {
+              name: "Produce Magical Items",
+              description: "Convert 5% of production into Item Forge parts",
+            },
+          ]}
+        />
+        <TomeUnlock
+          name="Aetherforged"
+          tier={9}
+          type="Major Race Transformation"
+          description="Why stick to our frail mortal bodies when the way to improvement is right there?"
+          tags={["Defense +2", "Blight Resistance +2"]}
+          abilityLabel="Traits"
+          abilities={[
+            {
+              name: "Mind and Machine",
+              description: "Allows benefit from effects targeting constructs",
+            },
+            {
+              name: "Upgradeable Parts",
+              description: "50% more experience gain",
+            },
+          ]}
+        />
+      </CustomTome>
     </>
   );
 }
