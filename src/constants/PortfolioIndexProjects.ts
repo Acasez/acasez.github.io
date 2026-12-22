@@ -152,6 +152,20 @@ export const gameDrafts: PortfolioProject[] = [
   },
 ];
 
+export const mods: PortfolioProject[] = [
+  {
+    imageLocation: "images/others/SnapPage2.JPG",
+    altText:
+      "Image of the page showing the search and filter tools, as well as the card for Hawks",
+    projectTags: ["Mod", "Solo"],
+    name: "My Hero Snap (2025-2026)",
+    subtitle: "A collection of card ideas",
+    projectPageLink: "MyHeroSnap",
+    description:
+      "Started as fun little design ideas, when I had been playing Marvel Snap too much. I worked on them with the intent to just post them on reddit, but that didn't happen. Instead I made a fun little gallery here to show them off and work on web design. I have 43 card designs based on the cast of My Hero Academia, and you can filter and search through them just like on the base Snap Database",
+  },
+];
+
 export const smallProjects: PortfolioProject[] = [
   {
     imageLocation: "images/others/BoomerangEnd.JPG",

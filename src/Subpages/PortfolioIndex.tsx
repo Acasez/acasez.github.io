@@ -9,6 +9,7 @@ import {
   gameDrafts,
   smallProjects,
   type PortfolioProject,
+  mods,
 } from "../constants/PortfolioIndexProjects";
 import { tagGroups } from "../constants/TagGroups";
 import type { TagName } from "../types/tags";
@@ -22,9 +23,7 @@ export default function PortfolioIndex() {
   const [selectedTag, setSelectedTag] = useState<TagName | null>(null);
 
   // Filter projects based on selected tag
-  const filterProjects = (
-    projects: PortfolioProject[],
-  ): PortfolioProject[] => {
+  const filterProjects = (projects: PortfolioProject[]): PortfolioProject[] => {
     return selectedTag
       ? projects.filter((project) =>
           project.projectTags.includes(selectedTag || ""),
@@ -34,11 +33,13 @@ export default function PortfolioIndex() {
 
   const filteredMainProjects = filterProjects(mainProjects);
   const filteredGameDrafts = filterProjects(gameDrafts);
+  const filteredMods = filterProjects(mods);
   const filteredSmallProjects = filterProjects(smallProjects);
 
   // Check if we have any projects to display in each section
   const hasMainProjects = filteredMainProjects.length > 0;
   const hasGameDrafts = filteredGameDrafts.length > 0;
+  const hasMods = filteredMods.length > 0;
   const hasSmallProjects = filteredSmallProjects.length > 0;
 
   return (
@@ -128,7 +129,49 @@ export default function PortfolioIndex() {
                   coverImage={false}
                 />
               </Section>
-              {index < filteredMainProjects.length - 1 && <hr />}
+              {index < filteredGameDrafts.length - 1 && <hr />}
+            </React.Fragment>
+          ))}
+        </>
+      )}
+      {/* Mods Section */}
+      {hasMods && (
+        <>
+          <TitleSection
+            title="Mods and expansion ideas to existing games"
+            subtitle="Content for games that aren't mine"
+            extraLine={
+              selectedTag
+                ? `Showing "${filteredMods.length}" projects tagged with "${selectedTag}."`
+                : ""
+            }
+            topBorder={true}
+          />
+          <hr />
+          {filteredMods.map((project, index) => (
+            <React.Fragment key={index}>
+              <Section contentReverse={index % 2 === 0}>
+                <MarkdownSection
+                  name={project.name}
+                  tagLine={project.subtitle}
+                  projectPageLink={project.projectPageLink}
+                  description={project.description}
+                >
+                  <ProjectLinks
+                    itchLink={project.itchLink}
+                    githubLink={project.githubLink}
+                    youtubeLink={project.youtubeLink}
+                    webpageLinks={project.webpageLinks}
+                  />
+                  <ProjectTags projectTags={project.projectTags} />
+                </MarkdownSection>
+                <ImageDisplay
+                  imageLocation={project.imageLocation}
+                  altText={project.altText}
+                  coverImage={false}
+                />
+              </Section>
+              {index < filteredMods.length - 1 && <hr />}
             </React.Fragment>
           ))}
         </>
@@ -175,7 +218,7 @@ export default function PortfolioIndex() {
         </>
       )}
       {/* Show message if no projects match the filter */}
-      {!hasMainProjects && !hasGameDrafts && !hasSmallProjects && (
+      {!hasMainProjects && !hasGameDrafts && !hasMods && !hasSmallProjects && (
         <p style={{ textAlign: "center", padding: "20px" }}>
           No projects found with the tag "{selectedTag}". Try another tag!
         </p>

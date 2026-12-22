@@ -116,8 +116,7 @@ but he provides great support to others, which is exactly how Hawks operates in 
 
 &nbsp;
 
-Great in a Move deck, providing move for a late drawn Dagger or Human Torch. Madame Web is a good
-comparison point. The Feathers works like Agony, merging with the next card you play there and also gives them Moveable.
+Great in a Move deck, providing move for a late drawn Dagger or Human Torch. Also a good option for versatility in other decks, to move around tech cards where fit better.
 
 ### Edgeshot
 *One must never neglect defense. Especially when attacking...*

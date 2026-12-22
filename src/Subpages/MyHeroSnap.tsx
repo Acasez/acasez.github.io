@@ -34,91 +34,97 @@ export default function MyHeroSnap() {
   const [selectedPowers, setSelectedPowers] = useState<Array<number | "-">>([]);
   const [selectedAbilities, setSelectedAbilities] = useState<Ability[]>([]);
 
-  const { filteredCards, costCounts, powerCounts, abilityCounts } = useMemo(() => {
-    const query = searchText.trim().toLocaleLowerCase();
-    const normalizeSearchText = (text: string) =>
-      text.replace(/_/g, " ").toLocaleLowerCase();
-    const matchesSearch = (card: (typeof snapCards)[number]) => {
-      const searchableText = normalizeSearchText(
-        `${card.name} ${card.effect} ${card.connectedCard}`,
-      );
-      return !query || searchableText.includes(normalizeSearchText(query));
-    };
-    const matchingCards = snapCards.filter((card) => {
-      const matchesCost =
-        selectedCosts.length === 0 || selectedCosts.includes(card.cost);
-      const matchesPower =
-        selectedPowers.length === 0 || selectedPowers.includes(card.power);
-      const matchesAbility =
-        selectedAbilities.length === 0 ||
-        card.ability.some((ability) => selectedAbilities.includes(ability));
+  const { filteredCards, costCounts, powerCounts, abilityCounts } =
+    useMemo(() => {
+      const query = searchText.trim().toLocaleLowerCase();
+      const normalizeSearchText = (text: string) =>
+        text.replace(/_/g, " ").toLocaleLowerCase();
+      const matchesSearch = (card: (typeof snapCards)[number]) => {
+        const searchableText = normalizeSearchText(
+          `${card.name} ${card.effect} ${card.connectedCard}`,
+        );
+        return !query || searchableText.includes(normalizeSearchText(query));
+      };
+      const matchingCards = snapCards.filter((card) => {
+        const matchesCost =
+          selectedCosts.length === 0 || selectedCosts.includes(card.cost);
+        const matchesPower =
+          selectedPowers.length === 0 || selectedPowers.includes(card.power);
+        const matchesAbility =
+          selectedAbilities.length === 0 ||
+          card.ability.some((ability) => selectedAbilities.includes(ability));
 
-      return matchesSearch(card) && matchesCost && matchesPower && matchesAbility;
-    });
+        return (
+          matchesSearch(card) && matchesCost && matchesPower && matchesAbility
+        );
+      });
 
-    const costCounts = new Map<number, number>();
-    const powerCounts = new Map<number | "-", number>();
-    const abilityCounts = new Map<Ability, number>();
-    snapCards.forEach((card) => {
-      if (
-        matchesSearch(card) &&
-        (selectedPowers.length === 0 || selectedPowers.includes(card.power)) &&
-        (selectedAbilities.length === 0 ||
-          card.ability.some((ability) => selectedAbilities.includes(ability)))
-      ) {
-        costCounts.set(card.cost, (costCounts.get(card.cost) ?? 0) + 1);
-      }
+      const costCounts = new Map<number, number>();
+      const powerCounts = new Map<number | "-", number>();
+      const abilityCounts = new Map<Ability, number>();
+      snapCards.forEach((card) => {
+        if (
+          matchesSearch(card) &&
+          (selectedPowers.length === 0 ||
+            selectedPowers.includes(card.power)) &&
+          (selectedAbilities.length === 0 ||
+            card.ability.some((ability) => selectedAbilities.includes(ability)))
+        ) {
+          costCounts.set(card.cost, (costCounts.get(card.cost) ?? 0) + 1);
+        }
 
-      if (
-        matchesSearch(card) &&
-        (selectedCosts.length === 0 || selectedCosts.includes(card.cost)) &&
-        (selectedAbilities.length === 0 ||
-          card.ability.some((ability) => selectedAbilities.includes(ability)))
-      ) {
-        powerCounts.set(card.power, (powerCounts.get(card.power) ?? 0) + 1);
-      }
+        if (
+          matchesSearch(card) &&
+          (selectedCosts.length === 0 || selectedCosts.includes(card.cost)) &&
+          (selectedAbilities.length === 0 ||
+            card.ability.some((ability) => selectedAbilities.includes(ability)))
+        ) {
+          powerCounts.set(card.power, (powerCounts.get(card.power) ?? 0) + 1);
+        }
 
-      if (
-        matchesSearch(card) &&
-        (selectedCosts.length === 0 || selectedCosts.includes(card.cost)) &&
-        (selectedPowers.length === 0 || selectedPowers.includes(card.power))
-      ) {
-        card.ability.forEach((ability) => {
-          abilityCounts.set(
-            ability,
-            (abilityCounts.get(ability) ?? 0) + 1,
-          );
-        });
-      }
-    });
+        if (
+          matchesSearch(card) &&
+          (selectedCosts.length === 0 || selectedCosts.includes(card.cost)) &&
+          (selectedPowers.length === 0 || selectedPowers.includes(card.power))
+        ) {
+          card.ability.forEach((ability) => {
+            abilityCounts.set(ability, (abilityCounts.get(ability) ?? 0) + 1);
+          });
+        }
+      });
 
-    matchingCards.sort((a, b) => {
-      let comparison: number;
-      if (sortBy === "name") {
-        comparison = a.name.localeCompare(b.name);
-      } else if (sortBy === "cost") {
-        comparison = a.cost - b.cost;
-      } else if (a.power === "-") {
-        comparison = b.power === "-" ? 0 : 1;
-      } else if (b.power === "-") {
-        comparison = -1;
-      } else {
-        comparison = a.power - b.power;
-      }
+      matchingCards.sort((a, b) => {
+        let comparison: number;
+        if (sortBy === "name") {
+          comparison = a.name.localeCompare(b.name);
+        } else if (sortBy === "cost") {
+          comparison = a.cost - b.cost;
+        } else if (a.power === "-") {
+          comparison = b.power === "-" ? 0 : 1;
+        } else if (b.power === "-") {
+          comparison = -1;
+        } else {
+          comparison = a.power - b.power;
+        }
 
-      if (comparison === 0) comparison = a.name.localeCompare(b.name);
-      return sortDirection === "asc" ? comparison : -comparison;
-    });
+        if (comparison === 0) comparison = a.name.localeCompare(b.name);
+        return sortDirection === "asc" ? comparison : -comparison;
+      });
 
-    return { filteredCards: matchingCards, costCounts, powerCounts, abilityCounts };
-  }, [
-    searchText,
-    selectedCosts,
-    selectedPowers,
-    selectedAbilities,
-    sortBy,
-    sortDirection,
-  ]);
+      return {
+        filteredCards: matchingCards,
+        costCounts,
+        powerCounts,
+        abilityCounts,
+      };
+    }, [
+      searchText,
+      selectedCosts,
+      selectedPowers,
+      selectedAbilities,
+      sortBy,
+      sortDirection,
+    ]);
 
   const toggleCost = (cost: number) => {
     setSelectedCosts((selected) =>
@@ -216,42 +222,43 @@ export default function MyHeroSnap() {
           </div>
         </div>
 
-        <fieldset className="flex flex-wrap items-center gap-2">
-          <legend className="mr-2 font-semibold">Cost</legend>
-          {costs.map((cost) => {
-            const count = costCounts.get(cost) ?? 0;
-            const selected = selectedCosts.includes(cost);
-            if (count === 0 && !selected) return null;
-            return (
-              <FilterButton
-                key={cost}
-                value={cost}
-                amount={count}
-                selected={selected}
-                onToggle={toggleCost}
-              />
-            );
-          })}
-        </fieldset>
+        <div className="flex flex-row gap-5">
+          <fieldset className="flex flex-wrap items-center gap-2">
+            <legend className="mr-2 font-semibold">Cost</legend>
+            {costs.map((cost) => {
+              const count = costCounts.get(cost) ?? 0;
+              const selected = selectedCosts.includes(cost);
+              if (count === 0 && !selected) return null;
+              return (
+                <FilterButton
+                  key={cost}
+                  value={cost}
+                  amount={count}
+                  selected={selected}
+                  onToggle={toggleCost}
+                />
+              );
+            })}
+          </fieldset>
 
-        <fieldset className="flex flex-wrap items-center gap-2">
-          <legend className="mr-2 font-semibold">Power</legend>
-          {powers.map((power) => {
-            const count = powerCounts.get(power) ?? 0;
-            const selected = selectedPowers.includes(power);
-            if (count === 0 && !selected) return null;
-            return (
-              <FilterButton
-                key={power}
-                value={power}
-                amount={count}
-                selected={selected}
-                onToggle={togglePower}
-              />
-            );
-          })}
-        </fieldset>
-
+          <fieldset className="flex flex-wrap items-center gap-2">
+            <legend className="mr-2 font-semibold">Power</legend>
+            {powers.map((power) => {
+              const count = powerCounts.get(power) ?? 0;
+              const selected = selectedPowers.includes(power);
+              if (count === 0 && !selected) return null;
+              return (
+                <FilterButton
+                  key={power}
+                  value={power}
+                  amount={count}
+                  selected={selected}
+                  onToggle={togglePower}
+                />
+              );
+            })}
+          </fieldset>
+        </div>
         <fieldset className="flex flex-wrap items-center gap-2">
           <legend className="mr-2 font-semibold">Ability</legend>
           {SNAP_ABILITIES.map((ability) => {

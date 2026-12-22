@@ -30,6 +30,7 @@ export const tagGroups = [
       { name: "Website", colorClass: "bg-[#1abc9c] text-white" },
       { name: "Level Design", colorClass: "bg-[#f39c12] text-white" },
       { name: "Game Concept", colorClass: "bg-[#34495e] text-white" },
+      { name: "Mod", colorClass: "bg-[#19473a] text-white" },
     ],
   },
   {
