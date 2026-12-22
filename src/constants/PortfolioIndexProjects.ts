@@ -164,6 +164,16 @@ export const mods: PortfolioProject[] = [
     description:
       "Started as fun little design ideas, when I had been playing Marvel Snap too much. I worked on them with the intent to just post them on reddit, but that didn't happen. Instead I made a fun little gallery here to show them off and work on web design. I have 43 card designs based on the cast of My Hero Academia, and you can filter and search through them just like on the base Snap Database",
   },
+  {
+    imageLocation: "images/AOW4/TomeOfSpirits.png",
+    altText: "Tome cover for the Tome of Spirits",
+    projectTags: ["Mod", "Solo"],
+    name: "Age of Wonders 4 Tomes (2024-2026)",
+    subtitle: "A collection of tomes",
+    projectPageLink: "AOW4Tomes",
+    description:
+      "I have been wanting to try modding games for years and last year I spent quite some time trying to make a Age of Wonders 4 mod, but the documentation was sparse and the modding software was not great. Still I did design some tomes, with units, spells and even some art so that I can post here.",
+  },
 ];
 
 export const smallProjects: PortfolioProject[] = [
