@@ -34,11 +34,14 @@ export default function MyHeroSnap() {
 
   const { filteredCards, costCounts, powerCounts } = useMemo(() => {
     const query = searchText.trim().toLocaleLowerCase();
-    const matchesSearch = (card: (typeof snapCards)[number]) =>
-      !query ||
-      `${card.name} ${card.effect} ${card.connectedCard}`
-        .toLocaleLowerCase()
-        .includes(query);
+    const normalizeSearchText = (text: string) =>
+      text.replace(/_/g, " ").toLocaleLowerCase();
+    const matchesSearch = (card: (typeof snapCards)[number]) => {
+      const searchableText = normalizeSearchText(
+        `${card.name} ${card.effect} ${card.connectedCard}`,
+      );
+      return !query || searchableText.includes(normalizeSearchText(query));
+    };
     const matchingCards = snapCards.filter((card) => {
       const matchesCost =
         selectedCosts.length === 0 || selectedCosts.includes(card.cost);
