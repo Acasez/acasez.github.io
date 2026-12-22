@@ -1,4 +1,4 @@
-import{i as e,t}from"./index-BxZQCuyW.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-DD9GovqR.js";import{t as s}from"./ProjectLinks-BUCcSWLx.js";import{t as c}from"./List-BbQ9w3M3.js";var l=e(),u=`### Overview\r
+import{i as e,t}from"./index-CWqsGlCx.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-BmEyGwSB.js";import{t as s}from"./ProjectLinks-DkQqizeg.js";import{t as c}from"./List-CdhLepCd.js";var l=e(),u=`### Overview\r
 Amsvartne is a 2D puzzle platformer I made as part of the start up group Corvian Games (now Tiny Creature Games). It focuses on narrative exploration and puzzle solving using light to navigate levels and solve puzzles. It's set in a mystical mine in a fantasy dieselpunk setting. I worked on the game and level design, as well as programming multiple game systems.\r
 \r
 \r
