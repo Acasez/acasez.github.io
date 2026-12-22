@@ -10,7 +10,7 @@ All rights reserved to Marvel Snap and My Hero Academia. Also, spoilers ahead fo
 
 &nbsp;
 
-Lets start right up with the symbol of peace himself, All Might. I wanted a simple design with a lot of power, since All Might is all about showing up and saving the day when things look impossible.
+For the symbol of peace himself, All Might. I wanted a simple design with a lot of power, since All Might is all about showing up and saving the day when things look impossible.
 
 &nbsp;
 
@@ -21,7 +21,7 @@ Lets start right up with the symbol of peace himself, All Might. I wanted a simp
 
 &nbsp;
 
-Deku/Izuko himself will have to wait, because I have a more complicated design with the Vestiges/Quirks. Instead we have the explody boy, Katsuki Bakugo. I wanted to play into his strive to be the best and rival nature with Deku and Shouto, so he grows in strength when he has stronger combatants near him, no matter if they are friend or foe.
+We have the explody boy, Katsuki Bakugo. I wanted to play into his strive to be the best and rival nature with Deku and Shouto, so he grows in strength when he has stronger combatants near him, no matter if they are friend or foe.
 
 &nbsp;
 

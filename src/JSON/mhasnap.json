@@ -4,300 +4,343 @@
         "cost": "0",
         "power": "0",
         "effect": "The first this card gains \npermanent Power, double it.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Nezu",
         "cost": "1",
         "power": "1",
         "effect": "Ongoing: Your hand size is 10. \nHas +1 Power for each card in your hand above 7",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Present_Mic",
         "cost": "1",
         "power": "1",
         "effect": "When a card with an Activate ability \nis played here, activate it \n(without using up it's Activate abilities)",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Activate"
     },
     {
         "name": "Mei_Hatsume",
         "cost": "1",
         "power": "2",
         "effect": "The first time you play a card of a unique Energy \ncost, give it +1 Power",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Pixie-Bob",
         "cost": "1",
         "power": "2",
         "effect": "On Reveal: Add a Rock here. \nOngoing: You can move a Rock each turn",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "On Reveal, Ongoing"
     },
     {
         "name": "Cellophane",
         "cost": "1",
         "power": "3",
         "effect": "When this moves, move the weakest\nenemy along with it (if possible).",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Move"
     },
     {
         "name": "Eri",
         "cost": "2",
         "power": "-1",
         "effect": "Activate: Revert all the changes that has \nhappened on this location this turn\n(Can't be used on the last turn)",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Activate"
     },
     {
         "name": "Earphone_Jack",
         "cost": "2",
         "power": "0",
         "effect": "Ongoing: Has Power equal to the most \nexpensive card in your opponents hand",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Curious",
         "cost": "2",
         "power": "1",
         "effect": "When your opponent plays \na card here, give it -2 Power.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Himiko_Toga",
         "cost": "2",
         "power": "1",
         "effect": "On Reveal: Transform into a copy of \nthe last card that got its Power reduced",
-        "connectedCard": ""
-    },
-    {
-        "name": "Mr._Compress",
-        "cost": "3",
-        "power": "4",
-        "effect": "On Reveal: Unreveal the last card played.\nIt's revealed again at the end of the game.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "On Reveal"
     },
     {
         "name": "Uravity",
         "cost": "2",
         "power": "1",
         "effect": "End of Turn: Return the first card played at this turn \nat this location for both players to their hand",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "End of Turn"
     },
     {
         "name": "Dynamight",
         "cost": "2",
         "power": "2",
         "effect": "End of Turn: If there is a card with more \npower at this location, gain 2 Power",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "End of Turn"
     },
     {
         "name": "Chargebolt",
         "cost": "2",
         "power": "2",
         "effect": "The first this card gains permanent Power, \nalso get that much extra Energy next turn",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Edgeshot",
         "cost": "2",
         "power": "2",
         "effect": "When this moves draw a card",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Move"
     },
     {
         "name": "Eraserhead",
         "cost": "2",
         "power": "3",
         "effect": "Activate: Remove the text of all \ncards played here this turn.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Activate"
     },
     {
         "name": "Mt_Lady",
         "cost": "2",
         "power": "3",
         "effect": "Ongoing: If your deck is empty +6 Power",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Best_Jeanist",
         "cost": "2",
         "power": "3",
         "effect": "Activate: Cards cannot move this turn. \nCards that try to move lose 2 Power",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Activate"
     },
     {
         "name": "One_For_All",
         "cost": "2",
         "power": "-",
         "effect": "On Reveal: Give a card here +2 Power for each time \nOne For All has been played and \nWhen Destroyed: Return One For All to hand",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Destroy"
     },
     {
         "name": "Hawks",
         "cost": "3",
         "power": "2",
         "effect": "On Reveal: Add 1 Power Feathers to all locations. ",
-        "connectedCard": "Fierce_Feather"
+        "connectedCard": "Fierce_Feather",
+        "ability": "Move, On Reveal"
     },
     {
         "name": "Tsukuyomi",
         "cost": "3",
         "power": "2",
         "effect": "On Reveal: Add Dark Shadow\nwith twice my Power here. \nWhen one of us Moves, we both Move",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Move, On Reveal"
     },
     {
         "name": "Oboro_Shirakumo",
         "cost": "3",
         "power": "2",
         "effect": "Movable once.\nWhen this is destroyed, replace it with Kurogiri",
-        "connectedCard": "Kurogiri"
+        "connectedCard": "Kurogiri",
+        "ability": "Destroy, Move"
     },
     {
         "name": "All_For_One",
         "cost": "3",
         "power": "2",
-        "effect": "At the end of each turn, if the lowest power card \nhere is weaker than All For One, merge it into this \nand move to a new location.",
-        "connectedCard": ""
+        "effect": "End of Turn: if the lowest power card \nhere is weaker than All For One, merge it into this \nand move to a new location.",
+        "connectedCard": "",
+        "ability": "End of Turn"
     },
     {
         "name": "La_Brava",
         "cost": "3",
         "power": "2",
         "effect": "When you play a card with reduced cost, \ngive it power equal to its cost reduction",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Twice",
         "cost": "3",
         "power": "3",
-        "effect": "Whenever you Discard a card, \ncreate a copy of this at a random location",
-        "connectedCard": ""
+        "effect": "Whenever you Discard a \ncard, create a copy of this.",
+        "connectedCard": "",
+        "ability": "Discard"
+    },
+    {
+        "name": "Mr._Compress",
+        "cost": "3",
+        "power": "4",
+        "effect": "On Reveal: Unreveal the last card played.\nIt's revealed again at the end of the game.",
+        "connectedCard": "",
+        "ability": "On Reveal"
     },
     {
         "name": "Froppy",
         "cost": "3",
         "power": "5",
         "effect": "When you return another card to your hand this\ncard follows and reduces both cards cost by 2",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Creati",
         "cost": "3",
         "power": "5",
         "effect": "Start of turn: Add a card with cost \nequal to your Max Energy to your hand",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Mirko",
         "cost": "3",
         "power": "7",
         "effect": "End of Turn: Move this to where\nthe strongest enemy card is",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "End of Turn"
     },
     {
         "name": "Lemillion",
         "cost": "4",
         "power": "2",
         "effect": "Movable. When this enters a location, return\nthe weakest enemy card there to their hand.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Move"
     },
     {
         "name": "Suneater",
         "cost": "4",
         "power": "2",
         "effect": "Ongoing: Has +3 Power for each\nkeyword among your other cards",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Dabi",
         "cost": "4",
         "power": "3",
         "effect": "Activate: Gain Power equal to thrice\nyour unspent energy this turn. ",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Activate"
     },
     {
         "name": "Lady_Nagant",
         "cost": "4",
         "power": "6",
         "effect": "On Reveal: If there is exactly one\nenemy card here, destroy it.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Destroy, On Reveal"
     },
     {
         "name": "Overhaul",
         "cost": "4",
         "power": "7",
         "effect": "On Reveal: Destroy the last played \nCard here, then resummon it.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Destroy, On Reveal"
     },
     {
         "name": "Nejire-Chan",
         "cost": "4",
         "power": "7",
         "effect": "Ongoing: 4 Cost cards cost 2 less.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Gigantomachia",
         "cost": "4",
         "power": "12",
         "effect": "Can only be played if have a\ncard that cost 6 or more here",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Plus_Ultra!",
         "cost": "4",
         "power": "-",
         "effect": "On Reveal: Double the Power of all your cards here",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "On Reveal"
     },
     {
         "name": "Redestro",
         "cost": "5",
         "power": "4",
         "effect": "Ongoing: Has +2 Power for \neach Created Card in play",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Shoto",
         "cost": "5",
         "power": "5",
         "effect": "On Reveal: If you have the same Power \nat the other two locations, gain \nOngoing: +5 Power at all locations",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "On Reveal"
     },
     {
         "name": "Star_and_Stripe",
         "cost": "5",
-        "power": "5",
-        "effect": "Ongoing: Your cards cost 0, \nbut you can only play 2 cards a turn.",
-        "connectedCard": ""
+        "power": "6",
+        "effect": "When you add this to your deck, choose two \ncards not in your deck. On Reveal: Add them \nto your hand, they cost 1 less.",
+        "connectedCard": "",
+        "ability": "On Reveal"
     },
     {
         "name": "Endeavor",
         "cost": "5",
         "power": "8",
         "effect": "Objective: Permanently increase the Power of\ncards 10 times -> Double this cards Power.",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Objective"
     },
     {
         "name": "Shigaraki",
         "cost": "6",
         "power": "12",
         "effect": "On Reveal: If you have the most Power here,\ndestroy this location and move to another one",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": "Destroy, On Reveal"
     },
     {
         "name": "All_Might",
         "cost": "6",
         "power": "18",
         "effect": "Can only be played if you are\nlosing this location by 10 or more",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     },
     {
         "name": "Gentle_Criminal",
         "cost": "7",
         "power": "11",
         "effect": "Costs 1 less for each returned \nto a player's hand this game",
-        "connectedCard": ""
+        "connectedCard": "",
+        "ability": ""
     }
 ]

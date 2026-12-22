@@ -7,6 +7,7 @@ import SnapCard from "../components/SnapCard";
 import snapCards from "../data/snapCards";
 import TitleSection from "../components/TitleSection";
 import SnapText from "../markdown/MyHeroSnap.md?raw";
+import { SNAP_ABILITIES, type Ability } from "../types/snapCard";
 import { parseMarkdownByHeaders } from "../utils/parseMarkdown";
 
 const MarkdownText = parseMarkdownByHeaders(SnapText);
@@ -31,8 +32,9 @@ export default function MyHeroSnap() {
   const [sortDirection, setSortDirection] = useState<SortDirection>("asc");
   const [selectedCosts, setSelectedCosts] = useState<number[]>([]);
   const [selectedPowers, setSelectedPowers] = useState<Array<number | "-">>([]);
+  const [selectedAbilities, setSelectedAbilities] = useState<Ability[]>([]);
 
-  const { filteredCards, costCounts, powerCounts } = useMemo(() => {
+  const { filteredCards, costCounts, powerCounts, abilityCounts } = useMemo(() => {
     const query = searchText.trim().toLocaleLowerCase();
     const normalizeSearchText = (text: string) =>
       text.replace(/_/g, " ").toLocaleLowerCase();
@@ -47,25 +49,46 @@ export default function MyHeroSnap() {
         selectedCosts.length === 0 || selectedCosts.includes(card.cost);
       const matchesPower =
         selectedPowers.length === 0 || selectedPowers.includes(card.power);
+      const matchesAbility =
+        selectedAbilities.length === 0 ||
+        card.ability.some((ability) => selectedAbilities.includes(ability));
 
-      return matchesSearch(card) && matchesCost && matchesPower;
+      return matchesSearch(card) && matchesCost && matchesPower && matchesAbility;
     });
 
     const costCounts = new Map<number, number>();
     const powerCounts = new Map<number | "-", number>();
+    const abilityCounts = new Map<Ability, number>();
     snapCards.forEach((card) => {
       if (
         matchesSearch(card) &&
-        (selectedPowers.length === 0 || selectedPowers.includes(card.power))
+        (selectedPowers.length === 0 || selectedPowers.includes(card.power)) &&
+        (selectedAbilities.length === 0 ||
+          card.ability.some((ability) => selectedAbilities.includes(ability)))
       ) {
         costCounts.set(card.cost, (costCounts.get(card.cost) ?? 0) + 1);
       }
 
       if (
         matchesSearch(card) &&
-        (selectedCosts.length === 0 || selectedCosts.includes(card.cost))
+        (selectedCosts.length === 0 || selectedCosts.includes(card.cost)) &&
+        (selectedAbilities.length === 0 ||
+          card.ability.some((ability) => selectedAbilities.includes(ability)))
       ) {
         powerCounts.set(card.power, (powerCounts.get(card.power) ?? 0) + 1);
+      }
+
+      if (
+        matchesSearch(card) &&
+        (selectedCosts.length === 0 || selectedCosts.includes(card.cost)) &&
+        (selectedPowers.length === 0 || selectedPowers.includes(card.power))
+      ) {
+        card.ability.forEach((ability) => {
+          abilityCounts.set(
+            ability,
+            (abilityCounts.get(ability) ?? 0) + 1,
+          );
+        });
       }
     });
 
@@ -87,8 +110,15 @@ export default function MyHeroSnap() {
       return sortDirection === "asc" ? comparison : -comparison;
     });
 
-    return { filteredCards: matchingCards, costCounts, powerCounts };
-  }, [searchText, selectedCosts, selectedPowers, sortBy, sortDirection]);
+    return { filteredCards: matchingCards, costCounts, powerCounts, abilityCounts };
+  }, [
+    searchText,
+    selectedCosts,
+    selectedPowers,
+    selectedAbilities,
+    sortBy,
+    sortDirection,
+  ]);
 
   const toggleCost = (cost: number) => {
     setSelectedCosts((selected) =>
@@ -103,6 +133,14 @@ export default function MyHeroSnap() {
       selected.includes(power)
         ? selected.filter((value) => value !== power)
         : [...selected, power],
+    );
+  };
+
+  const toggleAbility = (ability: Ability) => {
+    setSelectedAbilities((selected) =>
+      selected.includes(ability)
+        ? selected.filter((value) => value !== ability)
+        : [...selected, ability],
     );
   };
 
@@ -209,6 +247,24 @@ export default function MyHeroSnap() {
                 amount={count}
                 selected={selected}
                 onToggle={togglePower}
+              />
+            );
+          })}
+        </fieldset>
+
+        <fieldset className="flex flex-wrap items-center gap-2">
+          <legend className="mr-2 font-semibold">Ability</legend>
+          {SNAP_ABILITIES.map((ability) => {
+            const count = abilityCounts.get(ability) ?? 0;
+            const selected = selectedAbilities.includes(ability);
+            if (count === 0 && !selected) return null;
+            return (
+              <FilterButton
+                key={ability}
+                value={ability}
+                amount={count}
+                selected={selected}
+                onToggle={toggleAbility}
               />
             );
           })}
