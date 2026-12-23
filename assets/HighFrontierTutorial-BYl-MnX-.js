@@ -1,4 +1,4 @@
-import{i as e,t}from"./index-C7ToJcoR.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-ECcgNVyU.js";import{t as s}from"./ProjectLinks-BVqUumCN.js";import{t as c}from"./List-DjyVfeT1.js";/* empty css                */var l=e(),u=`### Overview\r
+import{i as e,t}from"./index-pSr_n4m-.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-C_QUni31.js";import{t as s}from"./ProjectLinks-BFBwmWZP.js";import{t as c}from"./List-G3hgQtfu.js";/* empty css                */var l=e(),u=`### Overview\r
 During the fall of 2025 I returned to Ion Games for 3 months to do another internship, this one focusing on the digital side. I worked on making a tutorial and UI improvements for the digital implementation of the board game High Frontier, as well as various bug fixes, performance improvements and debug tools. I worked with many talented interns, as well as game designers in the company.\r
 \r
 ### TutorialDesign\r

@@ -1,4 +1,4 @@
-import{i as e,t}from"./index-C7ToJcoR.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-ECcgNVyU.js";import{t as s}from"./ProjectLinks-BVqUumCN.js";import{t as c}from"./List-DjyVfeT1.js";import{t as l}from"./TechTreeVisualizer-OKFuuPUz.js";var u=e(),d=`### Overview\r
+import{i as e,t}from"./index-pSr_n4m-.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-C_QUni31.js";import{t as s}from"./ProjectLinks-BFBwmWZP.js";import{t as c}from"./List-G3hgQtfu.js";import{t as l}from"./TechTreeVisualizer-BhLF4_tH.js";var u=e(),d=`### Overview\r
 City State was made for my Bachelor's Thesis about different structures in Tech Trees. It's a fairly short city building game that was made to see how different tech tree structures of tech trees affect the gameplay experience. To do that I still needed to design an interesting and fun game, and I focused I worked on it afterwards to add some ‘juice’ to the game.\r
 \r
 ### Tooltips\r
