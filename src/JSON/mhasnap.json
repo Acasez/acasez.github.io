@@ -24,6 +24,14 @@
         "ability": "Activate"
     },
     {
+        "name": "Dynamight",
+        "cost": "1",
+        "power": "1",
+        "effect": "End of Turn: If there is a card with more \npower at this location, gain 2 Power",
+        "connectedCard": "",
+        "ability": "End of Turn"
+    },
+    {
         "name": "Mei_Hatsume",
         "cost": "1",
         "power": "2",
@@ -56,14 +64,6 @@
         "ability": "Activate"
     },
     {
-        "name": "Earphone_Jack",
-        "cost": "2",
-        "power": "0",
-        "effect": "Ongoing: Has Power equal to the most \nexpensive card in your opponents hand",
-        "connectedCard": "",
-        "ability": "Ongoing"
-    },
-    {
         "name": "Curious",
         "cost": "2",
         "power": "1",
@@ -88,14 +88,6 @@
         "ability": "End of Turn"
     },
     {
-        "name": "Dynamight",
-        "cost": "2",
-        "power": "2",
-        "effect": "End of Turn: If there is a card with more \npower at this location, gain 2 Power",
-        "connectedCard": "",
-        "ability": "End of Turn"
-    },
-    {
         "name": "Chargebolt",
         "cost": "2",
         "power": "2",
@@ -110,6 +102,14 @@
         "effect": "When this moves draw a card",
         "connectedCard": "",
         "ability": "Move"
+    },
+    {
+        "name": "Earphone_Jack",
+        "cost": "2",
+        "power": "3",
+        "effect": "Ongoing: Has Power equal to the most \nexpensive card in your opponents hand",
+        "connectedCard": "",
+        "ability": "Ongoing"
     },
     {
         "name": "Eraserhead",
@@ -171,7 +171,7 @@
         "name": "All_For_One",
         "cost": "3",
         "power": "2",
-        "effect": "End of Turn: if the lowest power card \nhere is weaker than All For One, merge it into this \nand move to a new location.",
+        "effect": "End of Turn: If the lowest power card here \nis weaker than All For One, merge it into \nthis and move to a new location.",
         "connectedCard": "",
         "ability": "End of Turn"
     },
@@ -274,7 +274,7 @@
     {
         "name": "Gigantomachia",
         "cost": "4",
-        "power": "12",
+        "power": "13",
         "effect": "Can only be played if have a\ncard that cost 6 or more here",
         "connectedCard": "",
         "ability": ""
@@ -290,7 +290,7 @@
     {
         "name": "Redestro",
         "cost": "5",
-        "power": "4",
+        "power": "2",
         "effect": "Ongoing: Has +2 Power for \neach Created Card in play",
         "connectedCard": "",
         "ability": "Ongoing"
@@ -339,7 +339,7 @@
         "name": "Gentle_Criminal",
         "cost": "7",
         "power": "11",
-        "effect": "Costs 1 less for each returned \nto a player's hand this game",
+        "effect": "Costs 1 less for each card returned \nto a player's hand this game",
         "connectedCard": "",
         "ability": ""
     }
