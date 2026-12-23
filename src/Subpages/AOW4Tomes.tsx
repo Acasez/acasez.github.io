@@ -412,7 +412,7 @@ export default function AOW4Tomes() {
         name="Tome of Craft"
         tier={4}
         subtitle="Materium - Improve your Golems, your Industry, and Your People"
-        description="Age of Wonders already has a few tomes to do with artifice (Artifice, the Construct, Dreadnought and the Creator), but you can never have enough. Improve your golems, your industry, and your people."
+        description="Age of Wonders already has a few tomes to do with artifice (Artifice, the Construct, Dreadnought and the Creator), but you can never have enough. Improve your golems, your industry, and your people. I would probably rename the current Artifice to Craft, and let this one be called Artifice if it got added to the game."
         tomeImageLocation="images/AOW4/TomeOfCraft.png"
       >
         <TomeUnlock
