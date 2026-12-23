@@ -174,7 +174,7 @@ export default function MyHeroSnap() {
       </Section>
       <section
         aria-label="Search, sort, and filter cards"
-        className="mx-80 flex flex-col gap-4 rounded-lg bg-green-200 p-4 text-slate-800 shadow"
+        className="mx-55 flex flex-col gap-4 rounded-lg bg-green-200 p-4 text-slate-800 shadow"
       >
         <div className="flex flex-col gap-3 md:flex-row">
           <label className="flex-1">

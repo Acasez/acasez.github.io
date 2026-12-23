@@ -25,7 +25,7 @@ We have the explody boy, Katsuki Bakugo. I wanted to play into his strive to be 
 
 &nbsp;
 
-He is obviously strong in decks that play cards with high power and also with the First Steps variants of the fantastic four for End of Turn synergies.
+He is obviously strong in decks that play cards with high power and also with the First Steps variants of the fantastic four for End of Turn synergies. Nebula is a good comparison point, though he grows with competition not without it.
 
 ### Shoto
 *I want it, too. I'll be a hero!*
@@ -383,7 +383,8 @@ I was thinking of an effect for Midnight and wanted to synergize with all the Ac
 
 &nbsp;
 
-Redestro was going to deal with Created Cards from the start, he both makes them by his company and reacts to them, stress quirk growing more powerful to surprises. So why not just make him grow powerful from both. This is maybe slightly overtuned? Drop Ultron next turn and he can get 20 power, but then you have a board of 2 power drones that lose the other locations. So it might be fine. I was more considering a collector package, so maybe he should only get power for cards created in hand like Victoria Hand.
+Redestro was going to deal with Created Cards from the start, he both makes them by his company and reacts to them, stress quirk growing more powerful to surprises. So why not just make him grow powerful from both. This is maybe slightly overtuned? Drop Ultron next turn and he can get 18 power, but then you have a board of 2 power drones that lose the other locations. So it might be fine. I was more considering a collector package, so maybe he should only get power for cards created in hand like Victoria Hand.
+
 ### Star_and_Stripe
 *I'll never forget the sight of those two hair tufts! He was my role model from that day forward!! As a show of my own even greater dedication to peace, I went for... eight tufts!*
 
