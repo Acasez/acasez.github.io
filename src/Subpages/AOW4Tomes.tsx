@@ -178,7 +178,7 @@ export default function AOW4Tomes() {
             {
               name: "Blinding Flare",
               description:
-                "1 Action, 2 turns cooldown. Enemies in two tiles have a 75% chance to be blinded",
+                "1 Action, 2 turns cooldown. Enemies in two tiles of this have a 80% chance to be blinded",
             },
             {
               name: "Blinding Radiance",
@@ -254,17 +254,12 @@ export default function AOW4Tomes() {
             {
               name: "Ranged Attack",
               description:
-                "Repeating, range 3. Deal 12 spirit damage, 12 fire damage",
+                "Repeating, range 3. Deal 12 spirit damage, 12 fire damage. This attack always hits and deals 50% more damage to blinded foes",
             },
             {
               name: "Dispel Darkness",
               description:
                 "1 Action. Removes tile effects and removes negative statuses on friendly units within 2 spaces",
-            },
-            {
-              name: "Spark of the Sun",
-              description:
-                "Always hits and deals 25% more damage to blinded foes",
             },
           ]}
         />
@@ -330,7 +325,12 @@ export default function AOW4Tomes() {
           type="Mythic Unit"
           unitTier={4}
           description="Small drones can be sent to deal with weaker threats or deployed from our fortresses."
-          tags={["Flying", "Explosive Death", "Low Maintenance"]}
+          tags={[
+            "Flying",
+            "Explosive Death",
+            "Low Maintenance",
+            "Fast Movement",
+          ]}
           abilities={[
             {
               name: "Zap",
