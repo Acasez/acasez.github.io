@@ -110,11 +110,11 @@ const mainProjectMetadata: PortfolioProjectMetadata[] = [
     projectPageLink: "Kastorix",
     webpageLinks: [
       {
-        url: "https://acasez.github.io/Kastorix/RPG%20Overview",
+        url: "https://acasez.github.io/kastorixv2/",
         label: "TTRPG Home Page",
       },
       {
-        url: "https://acasez.github.io/Kastorix/InteractivePages/CharactherSheet.html",
+        url: "https://acasez.github.io/kastorixv2/characterSheet",
         label: "Character Sheet",
       },
     ],

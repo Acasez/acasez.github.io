@@ -19,7 +19,7 @@ export default function ImageDisplay({
     <>
       <div
         className={
-          coverImage ? "w-full" : "w-full md:w-[42%] md:max-w-200 md:shrink-0"
+          coverImage ? "w-full" : "w-full md:w-[42%] md:max-w-175 md:shrink-0"
         }
       >
         {imageCaption ? (
