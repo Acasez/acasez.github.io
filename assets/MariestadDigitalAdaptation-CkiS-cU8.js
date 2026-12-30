@@ -1,4 +1,4 @@
-import{i as e,t}from"./index-pSr_n4m-.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-C_QUni31.js";import{t as s}from"./ProjectLinks-BFBwmWZP.js";import{t as c}from"./List-G3hgQtfu.js";/* empty css                */var l=e(),u=`### Overview\r
+import{i as e,t}from"./index-Bi1sqH1b.js";import{a as n,i as r,n as i,r as a,t as o}from"./ImageDisplay-iAs_0W1w.js";import{t as s}from"./ProjectLinks-y4wryNRI.js";import{t as c}from"./List-jd66DtLa.js";/* empty css                */var l=e(),u=`### Overview\r
 I made a digital, solo only, adaption of the Mariestad Board Game. It has most of the features of a physical board game and an inbuilt tutorial. It has support to be played in both English and Swedish and has options for different amounts of starting pollution, to provide different levels of challenge.\r
 \r
 &nbsp;\r
