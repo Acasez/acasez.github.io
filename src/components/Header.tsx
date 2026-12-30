@@ -15,7 +15,7 @@ function NavItem({ item, depth }: NavItemProps) {
   const visibleChildren = (item.children ?? []).filter(isVisible);
   const hasChildren = visibleChildren.length > 0;
   const header = item.header || "Dashboard";
-  const linkClassName = `block text-text-light no-underline whitespace-nowrap overflow-hidden transition-all duration-300 hover:text-gray-300 [&.active]:font-bold ${
+  const linkClassName = `block text-text-light no-underline whitespace-nowrap overflow-hidden transition-all duration-300 hover:text-gray-300 [&.active]:font-bold max-md:whitespace-normal max-md:text-sm ${
     depth === 0 ? "" : "px-4 py-2 hover:bg-gray-800"
   }`;
 
@@ -23,12 +23,12 @@ function NavItem({ item, depth }: NavItemProps) {
     <li
       className={`relative ${
         depth === 0
-          ? "grow text-center px-4 py-2.5 text-xl max-md:w-full max-md:text-left md:max-[1080px]:flex-initial md:max-[1080px]:min-w-30 md:max-[1080px]:text-base md:max-[1080px]:px-2.5 md:max-[1080px]:py-2"
+          ? "grow text-center px-4 py-2.5 text-xl max-md:w-auto max-md:min-w-36 max-md:flex-1 max-md:px-2 max-md:py-2 max-md:text-base md:max-[1080px]:flex-initial md:max-[1080px]:min-w-30 md:max-[1080px]:text-base md:max-[1080px]:px-2.5 md:max-[1080px]:py-2"
           : "w-full text-left text-base"
       } ${hasChildren ? "[&:hover>ul]:block [&:focus-within>ul]:block" : ""}`}
     >
       {hasChildren ? (
-        <div className="flex items-center justify-center gap-1 max-md:justify-start">
+        <div className="flex items-center justify-center gap-1 max-md:justify-center">
           {item.path ? (
             <NavLink
               to={item.path || "/"}
@@ -88,7 +88,7 @@ export default function Header() {
       className="bg-black text-text-light border-striking border-b-2"
       role="navigation"
     >
-      <ul className="flex list-none w-full p-0 m-0 max-md:flex-col max-md:w-full md:flex-wrap md:justify-center xl:flex-nowrap">
+      <ul className="flex list-none w-full flex-wrap justify-center p-0 m-0 max-md:flex-row max-md:w-full md:flex-wrap md:justify-center xl:flex-wrap">
         {routes.filter(isVisible).map((item) => (
           <NavItem key={item.path ?? item.header} item={item} depth={0} />
         ))}

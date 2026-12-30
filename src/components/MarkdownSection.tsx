@@ -77,10 +77,10 @@ export default function MarkdownSection({
   };
 
   return (
-    <div className="">
+    <div className="min-w-0 flex-1">
       {projectPageLink ? (
         <NavLink
-          className="text-5xl text-text-projectTitle text-center font-bold block self-center mb-2"
+          className="mb-2 block self-center text-center text-3xl font-bold text-text-projectTitle sm:text-4xl md:text-5xl"
           to={projectPageLink}
         >
           <span className="relative inline-block after:absolute after:bottom-0 after:left-0 after:w-full after:origin-left after:scale-x-0 after:border-b-3 after:border-striking after:transition-transform after:duration-300 after:content-[''] hover:after:scale-x-100">
@@ -88,7 +88,7 @@ export default function MarkdownSection({
           </span>
         </NavLink>
       ) : (
-        <h1 className="text-5xl text-orange-500 text-center font-bold">
+        <h1 className="text-center text-3xl font-bold text-orange-500 sm:text-4xl md:text-5xl">
           {name}
         </h1>
       )}

@@ -13,7 +13,7 @@ export default function ProjectTags({ projectTags, selectedTag }: TagProps) {
   if (!projectTags) return null;
 
   return (
-    <div className="flex justify-center gap-1.5 bg-blue-300 rounded-2xl p-3 w-fit self-center">
+    <div className="flex max-w-full flex-wrap justify-center gap-1.5 rounded-2xl bg-blue-300 p-3 w-fit self-center">
       {projectTags.map((tag) => (
         <div
           key={tag}

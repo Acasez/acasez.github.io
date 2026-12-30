@@ -10,14 +10,16 @@ export default function HeroSection() {
   return (
     <>
       <section id="top" className="bg-linear-to-b from-sky-300">
-        <div className="flex flex-row p-3 gap-3">
+        <div className="flex flex-col gap-4 p-3 md:flex-row">
           <ImageDisplay
             imageLocation="images/AboutMe/Photo.jpg"
             altText="Picture of me"
             coverImage={false}
           />
-          <div className="text-black text-lg">
-            <h2 className="text-4xl text-center underline m-1">Heya!</h2>
+          <div className="min-w-0 flex-1 text-lg text-black">
+            <h2 className="m-1 text-center text-3xl underline sm:text-4xl">
+              Heya!
+            </h2>
             <MarkdownSection description={DESC.Overview} children={false} />
             <ProjectLinks
               itchLink="https://acasez.itch.io"
